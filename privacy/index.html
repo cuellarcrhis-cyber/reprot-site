@@ -28,7 +28,7 @@
   <article class="post">
     <div class="post-head">
       <h1>Privacy Policy</h1>
-      <p class="dek">Effective October 30, 2026</p>
+      <p class="dek">Effective December 16, 2026 · <a href="#changes">What changed</a></p>
     </div>
     <div class="prose">
 <div class="card">
@@ -38,7 +38,8 @@
       <li>Your workouts, settings and name stay on your iPhone.</li>
       <li>The camera counts reps on your phone. Video is never recorded or uploaded.</li>
       <li>Rep Rot can't see which apps you block or how long you use them.</li>
-      <li>By default, the only thing that leaves your phone is a small "finished a set today" record (a date and an exercise name, nothing personal), used to show how many people did the same workout.</li>
+      <li>By default, the only thing that leaves your phone is a small "active today" record: the date, the exercise, why you moved (for example, to unlock apps or stop an alarm), how many sets, and whether you're on the free plan, the trial or Pro. Nothing personal. It shows how many people did the same workout, and lets us count, in total, how many people use Rep Rot each day and month.</li>
+      <li>Rep Rot keeps a log of what you do in the app (like rules added or sets finished) on your iPhone, to show your own stats. It never leaves your phone.</li>
       <li>If you turn on "Help improve rep counting", your answers to "How did the count go?" are also sent anonymously, plus movement points (a stick figure, never video or photos) for sets that were miscounted. It's off unless you turn it on.</li>
     </ul>
   </div>
@@ -62,14 +63,20 @@
   <h2>Alarms and notifications</h2>
   <p>Alarms (Apple's AlarmKit) and notifications are scheduled locally on your iPhone. No notification content is sent to us.</p>
 
-  <h2>The "people did this today" count</h2>
-  <p>When you finish a set, and if you're signed in to iCloud, Rep Rot saves a small record to Apple's CloudKit public database. It contains only:</p>
+  <h2>The "active today" record</h2>
+  <p>When you finish a set or a Lock In workout, and if you're signed in to iCloud, Rep Rot saves one small record per day to Apple's CloudKit public database. It contains only:</p>
   <ul>
-    <li>the date (for example, 2026-10-18), and</li>
-    <li>the exercise name (for example, Push-Ups).</li>
+    <li>the date (for example, 2026-12-18);</li>
+    <li>the exercise name (for example, Push-Ups);</li>
+    <li>why you moved that day (for example, "unlock", "alarm" or "Lock In");</li>
+    <li>how many sets you did that day; and</li>
+    <li>your plan at the time: free, trial or Pro.</li>
   </ul>
-  <p>The record has a random name. CloudKit also keeps a pseudonymous identifier for whoever created it, which is specific to Rep Rot and is how each person counts only once. It is not your name, email or Apple ID, and we can't use it to identify you. These records are used only to show how many people completed the same exercise that day, and we classify them as fitness data used for app functionality, not linked to you and not used for tracking.</p>
-  <p>Rep Rot deletes your records from previous days the next time you open the app. If you delete the app or stop using it, your last record can stay in the database; email us and we'll remove old records. If you're not signed in to iCloud, nothing is saved. Apple processes this data under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+  <p>The record has a random name. CloudKit also keeps a pseudonymous identifier for whoever created it, which is specific to Rep Rot and is how each person counts only once. It is not your name, email or Apple ID, and we can't use it to identify you. These records are used to show how many people completed the same exercise that day, and to count, in total, how many people use Rep Rot each day and month, on which plan, and which kinds of rules get people moving. We only look at totals, never at one person's records. We classify them as fitness data and product interaction data, used for app functionality and analytics, not linked to you and not used for tracking.</p>
+  <p>Rep Rot deletes your records older than 31 days the next time you open the app. If you delete the app or stop using it, your last record can stay in the database; email us and we'll remove old records. If you're not signed in to iCloud, nothing is saved. Apple processes this data under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+
+  <h2>Your stats, on your iPhone</h2>
+  <p>Rep Rot keeps a small log of what you do in the app, such as rules added, sets finished or given up, locks, and Pro screens shown, so it can show your own progress. It stays in Rep Rot's storage on your iPhone, is left out of backups, keeps about 180 days, and is deleted with the app. It never includes app names, video, photos or location, and it is never sent anywhere.</p>
 
   <h2>"Help improve rep counting" (optional)</h2>
   <p>Sometimes after a set, Rep Rot asks how accurate the count was. You can skip it, or turn the question off in Triggers → Rep counting. Your answer is saved on your iPhone.</p>
@@ -104,8 +111,9 @@
   <h2>Changes</h2>
   <p>If this policy changes, we'll update this page and the date above. Significant changes will also be noted in the app's release notes.</p>
 
-  <h2>Change history</h2>
+  <h2 id="changes">Change history</h2>
   <ul>
+    <li><strong>December 16, 2026:</strong> The daily record now also says why you moved (for example, an unlock or an alarm), how many sets, and your plan (free, trial or Pro), and is kept 31 days instead of one, so we can count active users in total. Lock In workouts count too. Rep Rot also keeps an activity log on your iPhone for your own stats; it never leaves your phone.</li>
     <li><strong>October 30, 2026:</strong> Added optional rep-count feedback. Rep Rot may ask "How did the count go?" after a set; answers stay on your phone unless you turn on "Help improve rep counting", which sends them anonymously with movement points for miscounted sets. Report a problem can attach the last miscounted set.</li>
     <li><strong>October 18, 2026:</strong> First version.</li>
   </ul>
