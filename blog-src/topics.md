@@ -54,7 +54,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] Boredom Is Not an Emergency — boredom and phone use — point of view (2026-11-26, boredom-is-not-an-emergency)
 - [x] How to Do Push-Ups Without Wrist Pain — push-ups wrist pain — how-to (2026-11-27, push-ups-wrist-pain; published as "Push-Ups and Wrist Pain: 7 Fixes, Easiest First")
 - [x] The 100 Push-Ups a Day Challenge: Who It's For and How to Do It Safely — 100 push-ups a day — how-to (2026-11-28, 100-push-ups-a-day; published as "100 Push-Ups a Day: Who It's For and How to Do It Safely")
-- [ ] How to Do a Glute Bridge (and Why It Helps if You Sit All Day) — glute bridge — how-to
+- [x] How to Do a Glute Bridge (and Why It Helps if You Sit All Day) — glute bridge — how-to (2026-11-29, glute-bridge; published as "How to Do a Glute Bridge, and What It Does if You Sit All Day" — title softened because the 'sitting switches glutes off' claim has no good evidence)
 - [ ] You Feel Tired After Scrolling for a Reason — tired after scrolling — point of view
 - [ ] How to Wake Up Early When You're Not a Morning Person — how to wake up early — how-to (keep distinct from your-alarm-isnt-too-quiet: this is shifting the sleep schedule, not getting out of bed)
 - [ ] How to Do Chair Dips at Home Without Hurting Your Shoulders — chair dips — how-to
@@ -64,3 +64,13 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [ ] Morning Sunlight: Does It Really Help You Wake Up? — morning sunlight — point of view
 - [ ] How to Do Mountain Climbers (Start With the Slow Version) — mountain climbers — how-to
 - [ ] A 10-Minute Bodyweight Workout for Beginners — 10 minute workout at home — how-to (keep distinct from 5-minute-morning-workout: full-body, any time, with a progression)
+- [ ] How to Do Lunges Correctly (and Make Them Kinder to Your Knees) — how to do lunges — how-to (keep distinct from no-equipment-leg-workout: form and knee fixes only)
+- [ ] Why You Wake Up at 3 a.m. and Reach for Your Phone — waking up in the middle of the night — point of view (sleep-hygiene angle only; no diagnosis, point to a doctor for insomnia)
+- [ ] How to Use Grayscale on iPhone to Make Your Phone Less Tempting — grayscale iPhone — how-to (check Apple's current Color Filters path)
+- [ ] Wall Push-Ups: The Beginner Move That Actually Builds Strength — wall push-ups — how-to (check overlap with how-to-do-your-first-push-up; angle: wall push-ups as their own workout)
+- [ ] Doomscrolling at Night Isn't Rest. Here's What Is. — revenge bedtime procrastination — point of view (check overlap with your-phone-before-bed)
+- [ ] How to Do a Hollow Body Hold (Beginner Versions First) — hollow body hold — how-to
+- [ ] Screen Time on Weekends: Why It Doubles and What to Do — screen time weekends — point of view
+- [ ] How to Do Calf Raises at Home — calf raises — how-to
+- [ ] Bird Dog Exercise: How to Do It and Common Mistakes — bird dog exercise — how-to
+- [ ] Is Walking After Waking Up Better Than Coffee? — morning walk benefits — point of view (check overlap with morning sunlight topic; keep claims to what studies show)

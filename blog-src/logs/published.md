@@ -33,3 +33,4 @@
 2026-11-26  boredom-is-not-an-emergency  Boredom and Phone Use: Why Boredom Isn't an Emergency  (1998 words)
 2026-11-27  push-ups-wrist-pain  Push-Ups and Wrist Pain: 7 Fixes, Easiest First  (2101 words)
 2026-11-28  100-push-ups-a-day  100 Push-Ups a Day: Who It's For and How to Do It Safely  (2071 words)
+2026-11-29  glute-bridge  How to Do a Glute Bridge, and What It Does if You Sit All Day  (2049 words)
