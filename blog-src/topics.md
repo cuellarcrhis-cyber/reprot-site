@@ -55,7 +55,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] How to Do Push-Ups Without Wrist Pain — push-ups wrist pain — how-to (2026-11-27, push-ups-wrist-pain; published as "Push-Ups and Wrist Pain: 7 Fixes, Easiest First")
 - [x] The 100 Push-Ups a Day Challenge: Who It's For and How to Do It Safely — 100 push-ups a day — how-to (2026-11-28, 100-push-ups-a-day; published as "100 Push-Ups a Day: Who It's For and How to Do It Safely")
 - [x] How to Do a Glute Bridge (and Why It Helps if You Sit All Day) — glute bridge — how-to (2026-11-29, glute-bridge; published as "How to Do a Glute Bridge, and What It Does if You Sit All Day" — title softened because the 'sitting switches glutes off' claim has no good evidence)
-- [ ] You Feel Tired After Scrolling for a Reason — tired after scrolling — point of view
+- [x] You Feel Tired After Scrolling for a Reason — tired after scrolling — point of view (2026-11-30, tired-after-scrolling; published as "Why You Feel Tired After Scrolling (It Isn't Rest)")
 - [ ] How to Wake Up Early When You're Not a Morning Person — how to wake up early — how-to (keep distinct from your-alarm-isnt-too-quiet: this is shifting the sleep schedule, not getting out of bed)
 - [ ] How to Do Chair Dips at Home Without Hurting Your Shoulders — chair dips — how-to
 - [ ] How to Turn Off Notifications on iPhone Without Missing What Matters — turn off notifications iPhone — how-to (check overlap with how-to-stop-doomscrolling-on-iphone first; angle: which to keep, Focus and summaries)
