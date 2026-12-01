@@ -35,3 +35,4 @@
 2026-11-28  100-push-ups-a-day  100 Push-Ups a Day: Who It's For and How to Do It Safely  (2071 words)
 2026-11-29  glute-bridge  How to Do a Glute Bridge, and What It Does if You Sit All Day  (2049 words)
 2026-11-30  tired-after-scrolling  Why You Feel Tired After Scrolling (It Isn't Rest)  (2149 words)
+2026-12-01  how-to-wake-up-early  How to Wake Up Early When You're Not a Morning Person  (2294 words)
