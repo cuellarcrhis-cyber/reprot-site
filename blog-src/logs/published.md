@@ -36,3 +36,4 @@
 2026-11-29  glute-bridge  How to Do a Glute Bridge, and What It Does if You Sit All Day  (2049 words)
 2026-11-30  tired-after-scrolling  Why You Feel Tired After Scrolling (It Isn't Rest)  (2149 words)
 2026-12-01  how-to-wake-up-early  How to Wake Up Early When You're Not a Morning Person  (2294 words)
+2026-12-02  chair-dips  How to Do Chair Dips at Home Without Hurting Your Shoulders  (2089 words)

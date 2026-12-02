@@ -57,7 +57,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] How to Do a Glute Bridge (and Why It Helps if You Sit All Day) — glute bridge — how-to (2026-11-29, glute-bridge; published as "How to Do a Glute Bridge, and What It Does if You Sit All Day" — title softened because the 'sitting switches glutes off' claim has no good evidence)
 - [x] You Feel Tired After Scrolling for a Reason — tired after scrolling — point of view (2026-11-30, tired-after-scrolling; published as "Why You Feel Tired After Scrolling (It Isn't Rest)")
 - [x] How to Wake Up Early When You're Not a Morning Person — how to wake up early — how-to (keep distinct from your-alarm-isnt-too-quiet: this is shifting the sleep schedule, not getting out of bed; done 2026-12-01, how-to-wake-up-early)
-- [ ] How to Do Chair Dips at Home Without Hurting Your Shoulders — chair dips — how-to
+- [x] How to Do Chair Dips at Home Without Hurting Your Shoulders — chair dips — how-to (2026-12-02, chair-dips)
 - [ ] How to Turn Off Notifications on iPhone Without Missing What Matters — turn off notifications iPhone — how-to (check overlap with how-to-stop-doomscrolling-on-iphone first; angle: which to keep, Focus and summaries)
 - [ ] Superman Exercise: How to Do It, Easier Versions and What It Works — superman exercise — how-to
 - [ ] Phantom Vibrations: Why You Feel Your Phone Buzz When It Didn't — phantom vibration — point of view
