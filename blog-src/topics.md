@@ -58,7 +58,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] You Feel Tired After Scrolling for a Reason — tired after scrolling — point of view (2026-11-30, tired-after-scrolling; published as "Why You Feel Tired After Scrolling (It Isn't Rest)")
 - [x] How to Wake Up Early When You're Not a Morning Person — how to wake up early — how-to (keep distinct from your-alarm-isnt-too-quiet: this is shifting the sleep schedule, not getting out of bed; done 2026-12-01, how-to-wake-up-early)
 - [x] How to Do Chair Dips at Home Without Hurting Your Shoulders — chair dips — how-to (2026-12-02, chair-dips)
-- [ ] How to Turn Off Notifications on iPhone Without Missing What Matters — turn off notifications iPhone — how-to (check overlap with how-to-stop-doomscrolling-on-iphone first; angle: which to keep, Focus and summaries)
+- [x] How to Turn Off Notifications on iPhone Without Missing What Matters — turn off notifications iPhone — how-to (2026-12-03, turn-off-notifications-iphone; published as "How to Turn Off Notifications on iPhone (and Keep What Matters)"; overlap checked: doomscrolling post has one table row only)
 - [ ] Superman Exercise: How to Do It, Easier Versions and What It Works — superman exercise — how-to
 - [ ] Phantom Vibrations: Why You Feel Your Phone Buzz When It Didn't — phantom vibration — point of view
 - [ ] Morning Sunlight: Does It Really Help You Wake Up? — morning sunlight — point of view
