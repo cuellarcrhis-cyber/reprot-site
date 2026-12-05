@@ -39,3 +39,4 @@
 2026-12-02  chair-dips  How to Do Chair Dips at Home Without Hurting Your Shoulders  (2089 words)
 2026-12-03  turn-off-notifications-iphone  How to Turn Off Notifications on iPhone (and Keep What Matters)  (2115 words)
 2026-12-04  superman-exercise  Superman Exercise: How to Do It, Easier Versions and What It Works  (2080 words)
+2026-12-05  phantom-vibrations  Phantom Vibrations: Why You Feel Your Phone Buzz When It Didn't  (1902 words)
