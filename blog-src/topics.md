@@ -61,7 +61,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] How to Turn Off Notifications on iPhone Without Missing What Matters — turn off notifications iPhone — how-to (2026-12-03, turn-off-notifications-iphone; published as "How to Turn Off Notifications on iPhone (and Keep What Matters)"; overlap checked: doomscrolling post has one table row only)
 - [x] Superman Exercise: How to Do It, Easier Versions and What It Works — superman exercise — how-to (2026-12-04, superman-exercise)
 - [x] Phantom Vibrations: Why You Feel Your Phone Buzz When It Didn't — phantom vibration — point of view (2026-12-05, phantom-vibrations)
-- [ ] Morning Sunlight: Does It Really Help You Wake Up? — morning sunlight — point of view
+- [x] Morning Sunlight: Does It Really Help You Wake Up? — morning sunlight — point of view (2026-12-06, morning-sunlight)
 - [ ] How to Do Mountain Climbers (Start With the Slow Version) — mountain climbers — how-to
 - [ ] A 10-Minute Bodyweight Workout for Beginners — 10 minute workout at home — how-to (keep distinct from 5-minute-morning-workout: full-body, any time, with a progression)
 - [ ] How to Do Lunges Correctly (and Make Them Kinder to Your Knees) — how to do lunges — how-to (keep distinct from no-equipment-leg-workout: form and knee fixes only)
