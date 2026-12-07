@@ -52,4 +52,4 @@ Most of us learn mountain climbers as a 30-second blur of knees, hips in the air
 
 ## 5. Pull quote
 
-"Mountain climbers have a speed limit: as fast as your hips stay level."
+"Slow is the version where you learn to hold a plank while your legs move, which is the whole point of the exercise."
