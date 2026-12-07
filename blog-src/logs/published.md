@@ -41,3 +41,4 @@
 2026-12-04  superman-exercise  Superman Exercise: How to Do It, Easier Versions and What It Works  (2080 words)
 2026-12-05  phantom-vibrations  Phantom Vibrations: Why You Feel Your Phone Buzz When It Didn't  (1902 words)
 2026-12-06  morning-sunlight  Morning Sunlight: Does It Really Help You Wake Up?  (2092 words)
+2026-12-07  mountain-climbers  How to Do Mountain Climbers (Start With the Slow Version)  (2214 words)
