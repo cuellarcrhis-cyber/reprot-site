@@ -63,7 +63,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] Phantom Vibrations: Why You Feel Your Phone Buzz When It Didn't — phantom vibration — point of view (2026-12-05, phantom-vibrations)
 - [x] Morning Sunlight: Does It Really Help You Wake Up? — morning sunlight — point of view (2026-12-06, morning-sunlight)
 - [x] How to Do Mountain Climbers (Start With the Slow Version) — mountain climbers — how-to (2026-12-07, mountain-climbers)
-- [ ] A 10-Minute Bodyweight Workout for Beginners — 10 minute workout at home — how-to (keep distinct from 5-minute-morning-workout: full-body, any time, with a progression)
+- [x] A 10-Minute Bodyweight Workout for Beginners — 10 minute workout at home — how-to (keep distinct from 5-minute-morning-workout: full-body, any time, with a progression; 2026-12-08, 10-minute-workout-at-home; published as "A 10-Minute Workout at Home for Beginners (No Equipment)")
 - [ ] How to Do Lunges Correctly (and Make Them Kinder to Your Knees) — how to do lunges — how-to (keep distinct from no-equipment-leg-workout: form and knee fixes only)
 - [ ] Why You Wake Up at 3 a.m. and Reach for Your Phone — waking up in the middle of the night — point of view (sleep-hygiene angle only; no diagnosis, point to a doctor for insomnia)
 - [ ] How to Use Grayscale on iPhone to Make Your Phone Less Tempting — grayscale iPhone — how-to (check Apple's current Color Filters path)
