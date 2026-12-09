@@ -43,3 +43,4 @@
 2026-12-06  morning-sunlight  Morning Sunlight: Does It Really Help You Wake Up?  (2092 words)
 2026-12-07  mountain-climbers  How to Do Mountain Climbers (Start With the Slow Version)  (2214 words)
 2026-12-08  10-minute-workout-at-home  A 10-Minute Workout at Home for Beginners (No Equipment)  (2008 words)
+2026-12-09  how-to-do-lunges  How to Do Lunges Correctly (and Make Them Kinder to Your Knees)  (2170 words)

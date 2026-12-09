@@ -64,7 +64,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] Morning Sunlight: Does It Really Help You Wake Up? — morning sunlight — point of view (2026-12-06, morning-sunlight)
 - [x] How to Do Mountain Climbers (Start With the Slow Version) — mountain climbers — how-to (2026-12-07, mountain-climbers)
 - [x] A 10-Minute Bodyweight Workout for Beginners — 10 minute workout at home — how-to (keep distinct from 5-minute-morning-workout: full-body, any time, with a progression; 2026-12-08, 10-minute-workout-at-home; published as "A 10-Minute Workout at Home for Beginners (No Equipment)")
-- [ ] How to Do Lunges Correctly (and Make Them Kinder to Your Knees) — how to do lunges — how-to (keep distinct from no-equipment-leg-workout: form and knee fixes only)
+- [x] How to Do Lunges Correctly (and Make Them Kinder to Your Knees) — how to do lunges — how-to (keep distinct from no-equipment-leg-workout: form and knee fixes only; 2026-12-09, how-to-do-lunges)
 - [ ] Why You Wake Up at 3 a.m. and Reach for Your Phone — waking up in the middle of the night — point of view (sleep-hygiene angle only; no diagnosis, point to a doctor for insomnia)
 - [ ] How to Use Grayscale on iPhone to Make Your Phone Less Tempting — grayscale iPhone — how-to (check Apple's current Color Filters path)
 - [ ] Wall Push-Ups: The Beginner Move That Actually Builds Strength — wall push-ups — how-to (check overlap with how-to-do-your-first-push-up; angle: wall push-ups as their own workout)
@@ -74,3 +74,13 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [ ] How to Do Calf Raises at Home — calf raises — how-to
 - [ ] Bird Dog Exercise: How to Do It and Common Mistakes — bird dog exercise — how-to
 - [ ] Is Walking After Waking Up Better Than Coffee? — morning walk benefits — point of view (check overlap with morning sunlight topic; keep claims to what studies show)
+- [ ] How to Do Step-Ups at Home (Your Stairs Are the Gym) — step ups at home — how-to (pick a safe step height; railing for balance)
+- [ ] How to Set a Screen Time Passcode That Actually Holds — screen time passcode iPhone — how-to (check overlap with how-to-set-app-limits-on-iphone; check Apple's current wording)
+- [ ] Night Shift on iPhone: Does It Actually Help You Sleep? — night shift iPhone sleep — point of view (honest evidence; check Apple's current path)
+- [ ] How to Do Side Planks (Start on Your Knees) — side plank — how-to (check overlap with plank-variations-for-beginners; angle: side plank on its own, with a ladder)
+- [ ] Why Sleeping In on Weekends Makes Monday Worse — sleeping in on weekends — point of view (social jet lag; no diagnosis, point to a doctor for insomnia)
+- [ ] How to Do Inchworms (Easier Versions for Tight Hamstrings) — inchworm exercise — how-to
+- [ ] How to Use a Focus Mode on iPhone to Work Without Distractions — focus mode iPhone work — how-to (check overlap with iphone-downtime-and-sleep-focus; work focus only)
+- [ ] Do You Really Need 10,000 Steps a Day? — 10000 steps a day — point of view (cite step-count studies honestly; no weight-loss framing)
+- [ ] How to Do Bear Crawls at Home — bear crawl exercise — how-to (wrist notes; link push-ups-wrist-pain)
+- [ ] How to Hide Apps on iPhone (and Whether It Helps You Scroll Less) — hide apps iPhone — how-to (check Apple's current steps; privacy note)
