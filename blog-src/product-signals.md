@@ -157,6 +157,10 @@ once the owner decides.
   morning side. After the alarm set, the phone is in hand and unlocked; the post
   pairs Rep Rot's alarm with iOS Scheduled Summary and a scheduled Focus for the
   first 30 minutes instead of claiming a morning lock. Still fails test 4.
+- 2026-12-10 note (waking-up-in-the-middle-of-the-night): fifth recurrence, the
+  3 a.m. version. AASM's advice and every top result say to leave the phone alone
+  after a night waking; limits are a daily budget, so the post points to Sleep
+  Focus and a phone off the nightstand instead of claiming a night lock. Still fails test 4.
 
 ### 2026-11-12 · A rep total counted across sets · claim gap
 - **From:** 100-rep-method (brief: briefs/100-rep-method.md)

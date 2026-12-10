@@ -65,7 +65,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] How to Do Mountain Climbers (Start With the Slow Version) — mountain climbers — how-to (2026-12-07, mountain-climbers)
 - [x] A 10-Minute Bodyweight Workout for Beginners — 10 minute workout at home — how-to (keep distinct from 5-minute-morning-workout: full-body, any time, with a progression; 2026-12-08, 10-minute-workout-at-home; published as "A 10-Minute Workout at Home for Beginners (No Equipment)")
 - [x] How to Do Lunges Correctly (and Make Them Kinder to Your Knees) — how to do lunges — how-to (keep distinct from no-equipment-leg-workout: form and knee fixes only; 2026-12-09, how-to-do-lunges)
-- [ ] Why You Wake Up at 3 a.m. and Reach for Your Phone — waking up in the middle of the night — point of view (sleep-hygiene angle only; no diagnosis, point to a doctor for insomnia)
+- [x] Why You Wake Up at 3 a.m. and Reach for Your Phone — waking up in the middle of the night — point of view (sleep-hygiene angle only; no diagnosis, point to a doctor for insomnia; 2026-12-10, waking-up-in-the-middle-of-the-night; published as "Waking Up in the Middle of the Night? Don't Grab the Phone" so the main phrase is in the title)
 - [ ] How to Use Grayscale on iPhone to Make Your Phone Less Tempting — grayscale iPhone — how-to (check Apple's current Color Filters path)
 - [ ] Wall Push-Ups: The Beginner Move That Actually Builds Strength — wall push-ups — how-to (check overlap with how-to-do-your-first-push-up; angle: wall push-ups as their own workout)
 - [ ] Doomscrolling at Night Isn't Rest. Here's What Is. — revenge bedtime procrastination — point of view (check overlap with your-phone-before-bed)
