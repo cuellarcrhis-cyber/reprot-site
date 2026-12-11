@@ -161,6 +161,11 @@ once the owner decides.
   3 a.m. version. AASM's advice and every top result say to leave the phone alone
   after a night waking; limits are a daily budget, so the post points to Sleep
   Focus and a phone off the nightstand instead of claiming a night lock. Still fails test 4.
+- 2026-12-11 note (grayscale-iphone): sixth recurrence. "Grayscale at night" is
+  the same set-time ask, and Dekker & Baumgartner 2024 (84 people) found grayscale
+  cut screen time ~20 min/day while unlocks didn't change. The post pairs a
+  scheduled grayscale with Rep Rot's daily limit and doesn't claim it stops pickups.
+  Still fails test 4.
 
 ### 2026-11-12 · A rep total counted across sets · claim gap
 - **From:** 100-rep-method (brief: briefs/100-rep-method.md)

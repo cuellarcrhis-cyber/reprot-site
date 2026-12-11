@@ -45,3 +45,4 @@
 2026-12-08  10-minute-workout-at-home  A 10-Minute Workout at Home for Beginners (No Equipment)  (2008 words)
 2026-12-09  how-to-do-lunges  How to Do Lunges Correctly (and Make Them Kinder to Your Knees)  (2170 words)
 2026-12-10  waking-up-in-the-middle-of-the-night  Waking Up in the Middle of the Night? Don't Grab the Phone  (2052 words)
+2026-12-11  grayscale-iphone  How to Use Grayscale on iPhone (and Whether It Cuts Screen Time)  (1907 words)
