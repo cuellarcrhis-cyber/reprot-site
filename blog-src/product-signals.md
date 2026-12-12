@@ -104,6 +104,11 @@ once the owner decides.
   is changing the hand: fist (knuckle) push-ups, handles or hex dumbbells, often
   on an incline. The post doesn't claim these are counted and suggests squats or
   a plank as the unlock set meanwhile. Add fist and handle push-ups to the camera test set.
+- 2026-12-12 note (wall-push-ups): every top result and the Kirk 2025 trial (22 sedentary
+  adults, all started on the wall) begin with standing wall push-ups, then one-arm wall,
+  table and knee versions. The post doesn't claim wall push-ups are counted and suggests
+  squats or a plank as the unlock set meanwhile. Add standing wall push-ups (side view,
+  phone on a counter) to the camera test set.
 
 ### 2026-11-05 · Set size: about half your max, never to failure · note
 - **From:** how-many-push-ups-a-day, grease-the-groove

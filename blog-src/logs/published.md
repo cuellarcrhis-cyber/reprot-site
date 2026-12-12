@@ -46,3 +46,4 @@
 2026-12-09  how-to-do-lunges  How to Do Lunges Correctly (and Make Them Kinder to Your Knees)  (2170 words)
 2026-12-10  waking-up-in-the-middle-of-the-night  Waking Up in the Middle of the Night? Don't Grab the Phone  (2052 words)
 2026-12-11  grayscale-iphone  How to Use Grayscale on iPhone (and Whether It Cuts Screen Time)  (1907 words)
+2026-12-12  wall-push-ups  Wall Push-Ups: How to Do Them and Make Them a Real Workout  (2125 words)

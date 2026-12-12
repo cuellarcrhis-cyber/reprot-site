@@ -67,7 +67,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] How to Do Lunges Correctly (and Make Them Kinder to Your Knees) — how to do lunges — how-to (keep distinct from no-equipment-leg-workout: form and knee fixes only; 2026-12-09, how-to-do-lunges)
 - [x] Why You Wake Up at 3 a.m. and Reach for Your Phone — waking up in the middle of the night — point of view (sleep-hygiene angle only; no diagnosis, point to a doctor for insomnia; 2026-12-10, waking-up-in-the-middle-of-the-night; published as "Waking Up in the Middle of the Night? Don't Grab the Phone" so the main phrase is in the title)
 - [x] How to Use Grayscale on iPhone to Make Your Phone Less Tempting — grayscale iPhone — how-to (check Apple's current Color Filters path; 2026-12-11, grayscale-iphone; published as "How to Use Grayscale on iPhone (and Whether It Cuts Screen Time)")
-- [ ] Wall Push-Ups: The Beginner Move That Actually Builds Strength — wall push-ups — how-to (check overlap with how-to-do-your-first-push-up; angle: wall push-ups as their own workout)
+- [x] Wall Push-Ups: The Beginner Move That Actually Builds Strength — wall push-ups — how-to (check overlap with how-to-do-your-first-push-up; angle: wall push-ups as their own workout; 2026-12-12, wall-push-ups; published as "Wall Push-Ups: How to Do Them and Make Them a Real Workout" — title avoids promising strength gains, since no study measured the wall alone)
 - [ ] Doomscrolling at Night Isn't Rest. Here's What Is. — revenge bedtime procrastination — point of view (check overlap with your-phone-before-bed)
 - [ ] How to Do a Hollow Body Hold (Beginner Versions First) — hollow body hold — how-to
 - [ ] Screen Time on Weekends: Why It Doubles and What to Do — screen time weekends — point of view
