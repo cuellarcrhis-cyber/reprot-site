@@ -148,6 +148,10 @@ once the owner decides.
 - **For Rep Rot:** limits are daily budgets, so the post couldn't promise a
   bedtime lock and didn't. A time-of-day trigger would fit the core loop.
 - **Tests:** 1, 2, 5 pass; 4 fails (a new trigger type, not a week's change)
+- 2026-12-13 note (revenge-bedtime-procrastination): a 2025 randomized trial (Sezer et al., 297 UK
+  adults, week-long diary) found a 5-minute if-then plan made fresh each evening for that night's
+  bedtime cut self-reported bedtime delay more than a one-off plan; Kamphorst 2018 (218 adults) links
+  delay to end-of-day depletion. Same gap: the moment is a set time each night, not a daily budget.
   and 3 is unproven. Likely to recur with the Downtime and phone-in-bed topics.
 - 2026-11-08 note (iphone-downtime-and-sleep-focus): recurred. Searchers for
   "iPhone downtime" want the phone to change at a set time; every top result
