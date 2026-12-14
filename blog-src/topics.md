@@ -69,7 +69,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] How to Use Grayscale on iPhone to Make Your Phone Less Tempting — grayscale iPhone — how-to (check Apple's current Color Filters path; 2026-12-11, grayscale-iphone; published as "How to Use Grayscale on iPhone (and Whether It Cuts Screen Time)")
 - [x] Wall Push-Ups: The Beginner Move That Actually Builds Strength — wall push-ups — how-to (check overlap with how-to-do-your-first-push-up; angle: wall push-ups as their own workout; 2026-12-12, wall-push-ups; published as "Wall Push-Ups: How to Do Them and Make Them a Real Workout" — title avoids promising strength gains, since no study measured the wall alone)
 - [x] Doomscrolling at Night Isn't Rest. Here's What Is. — revenge bedtime procrastination — point of view (check overlap with your-phone-before-bed) (2026-12-13, revenge-bedtime-procrastination)
-- [ ] How to Do a Hollow Body Hold (Beginner Versions First) — hollow body hold — how-to
+- [x] How to Do a Hollow Body Hold (Beginner Versions First) — hollow body hold — how-to (2026-12-14, hollow-body-hold)
 - [ ] Screen Time on Weekends: Why It Doubles and What to Do — screen time weekends — point of view
 - [ ] How to Do Calf Raises at Home — calf raises — how-to
 - [ ] Bird Dog Exercise: How to Do It and Common Mistakes — bird dog exercise — how-to
