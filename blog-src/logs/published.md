@@ -49,3 +49,4 @@
 2026-12-12  wall-push-ups  Wall Push-Ups: How to Do Them and Make Them a Real Workout  (2125 words)
 2026-12-13  revenge-bedtime-procrastination  Revenge Bedtime Procrastination Isn't Rest. Here's What Is.  (2095 words)
 2026-12-14  hollow-body-hold  How to Do a Hollow Body Hold (Beginner Versions First)  (2263 words)
+2026-12-15  screen-time-on-weekends  Screen Time on Weekends: The Problem Is the Empty Hours  (2125 words)

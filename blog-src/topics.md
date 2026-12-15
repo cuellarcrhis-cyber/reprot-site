@@ -70,7 +70,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] Wall Push-Ups: The Beginner Move That Actually Builds Strength — wall push-ups — how-to (check overlap with how-to-do-your-first-push-up; angle: wall push-ups as their own workout; 2026-12-12, wall-push-ups; published as "Wall Push-Ups: How to Do Them and Make Them a Real Workout" — title avoids promising strength gains, since no study measured the wall alone)
 - [x] Doomscrolling at Night Isn't Rest. Here's What Is. — revenge bedtime procrastination — point of view (check overlap with your-phone-before-bed) (2026-12-13, revenge-bedtime-procrastination)
 - [x] How to Do a Hollow Body Hold (Beginner Versions First) — hollow body hold — how-to (2026-12-14, hollow-body-hold)
-- [ ] Screen Time on Weekends: Why It Doubles and What to Do — screen time weekends — point of view
+- [x] Screen Time on Weekends: Why It Doubles and What to Do — screen time weekends — point of view (2026-12-15, screen-time-on-weekends; title changed to "The Problem Is the Empty Hours": adult tracking studies don't show weekend use doubling)
 - [ ] How to Do Calf Raises at Home — calf raises — how-to
 - [ ] Bird Dog Exercise: How to Do It and Common Mistakes — bird dog exercise — how-to
 - [ ] Is Walking After Waking Up Better Than Coffee? — morning walk benefits — point of view (check overlap with morning sunlight topic; keep claims to what studies show)
