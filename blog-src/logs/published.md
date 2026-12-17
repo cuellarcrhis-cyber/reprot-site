@@ -51,3 +51,4 @@
 2026-12-14  hollow-body-hold  How to Do a Hollow Body Hold (Beginner Versions First)  (2263 words)
 2026-12-15  screen-time-on-weekends  Screen Time on Weekends: The Problem Is the Empty Hours  (2125 words)
 2026-12-16  calf-raises  How to Do Calf Raises at Home (Your Bottom Stair Is Enough)  (1794 words)
+2026-12-17  bird-dog-exercise  Bird Dog Exercise: How to Do It and the Mistakes to Fix  (2296 words)
