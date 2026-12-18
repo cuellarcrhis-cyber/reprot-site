@@ -73,7 +73,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] Screen Time on Weekends: Why It Doubles and What to Do — screen time weekends — point of view (2026-12-15, screen-time-on-weekends; title changed to "The Problem Is the Empty Hours": adult tracking studies don't show weekend use doubling)
 - [x] How to Do Calf Raises at Home — calf raises — how-to (2026-12-16, calf-raises; published as "How to Do Calf Raises at Home (Your Bottom Stair Is Enough)")
 - [x] Bird Dog Exercise: How to Do It and Common Mistakes — bird dog exercise — how-to (2026-12-17, bird-dog-exercise; published as "Bird Dog Exercise: How to Do It and the Mistakes to Fix")
-- [ ] Is Walking After Waking Up Better Than Coffee? — morning walk benefits — point of view (check overlap with morning sunlight topic; keep claims to what studies show)
+- [x] Is Walking After Waking Up Better Than Coffee? — morning walk benefits — point of view (check overlap with morning sunlight topic; keep claims to what studies show) (2026-12-18, morning-walk-vs-coffee; published as "Morning Walk vs Coffee: Which Actually Wakes You Up?" with main phrase "morning walk vs coffee"; overlap with morning-sunlight and 5-minute-morning-workout checked, distinct)
 - [ ] How to Do Step-Ups at Home (Your Stairs Are the Gym) — step ups at home — how-to (pick a safe step height; railing for balance)
 - [ ] How to Set a Screen Time Passcode That Actually Holds — screen time passcode iPhone — how-to (check overlap with how-to-set-app-limits-on-iphone; check Apple's current wording)
 - [ ] Night Shift on iPhone: Does It Actually Help You Sleep? — night shift iPhone sleep — point of view (honest evidence; check Apple's current path)
