@@ -54,3 +54,4 @@
 2026-12-17  bird-dog-exercise  Bird Dog Exercise: How to Do It and the Mistakes to Fix  (2296 words)
 2026-12-18  morning-walk-vs-coffee  Morning Walk vs Coffee: Which Actually Wakes You Up?  (1845 words)
 2026-12-19  step-ups-at-home  How to Do Step-Ups at Home (Your Stairs Are the Gym)  (2054 words)
+2026-12-20  side-plank  How to Do a Side Plank (Start on Your Knees)  (1954 words)

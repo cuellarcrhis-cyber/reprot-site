@@ -75,9 +75,9 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [x] Bird Dog Exercise: How to Do It and Common Mistakes — bird dog exercise — how-to (2026-12-17, bird-dog-exercise; published as "Bird Dog Exercise: How to Do It and the Mistakes to Fix")
 - [x] Is Walking After Waking Up Better Than Coffee? — morning walk benefits — point of view (check overlap with morning sunlight topic; keep claims to what studies show) (2026-12-18, morning-walk-vs-coffee; published as "Morning Walk vs Coffee: Which Actually Wakes You Up?" with main phrase "morning walk vs coffee"; overlap with morning-sunlight and 5-minute-morning-workout checked, distinct)
 - [x] How to Do Step-Ups at Home (Your Stairs Are the Gym) — step ups at home — how-to (pick a safe step height; railing for balance) (2026-12-19, step-ups-at-home)
-- [ ] How to Set a Screen Time Passcode That Actually Holds — screen time passcode iPhone — how-to (check overlap with how-to-set-app-limits-on-iphone; check Apple's current wording)
-- [ ] Night Shift on iPhone: Does It Actually Help You Sleep? — night shift iPhone sleep — point of view (honest evidence; check Apple's current path)
-- [ ] How to Do Side Planks (Start on Your Knees) — side plank — how-to (check overlap with plank-variations-for-beginners; angle: side plank on its own, with a ladder)
+- [~] How to Set a Screen Time Passcode That Actually Holds — screen time passcode iPhone — how-to (check overlap with how-to-set-app-limits-on-iphone; check Apple's current wording) (skipped: overlaps how-to-set-app-limits-on-iphone)
+- [~] Night Shift on iPhone: Does It Actually Help You Sleep? — night shift iPhone sleep — point of view (honest evidence; check Apple's current path) (skipped: overlaps your-phone-before-bed)
+- [x] How to Do Side Planks (Start on Your Knees) — side plank — how-to (check overlap with plank-variations-for-beginners; angle: side plank on its own, with a ladder) (2026-12-20, side-plank; published as "How to Do a Side Plank (Start on Your Knees)")
 - [ ] Why Sleeping In on Weekends Makes Monday Worse — sleeping in on weekends — point of view (social jet lag; no diagnosis, point to a doctor for insomnia)
 - [ ] How to Do Inchworms (Easier Versions for Tight Hamstrings) — inchworm exercise — how-to
 - [ ] How to Use a Focus Mode on iPhone to Work Without Distractions — focus mode iPhone work — how-to (check overlap with iphone-downtime-and-sleep-focus; work focus only)
