@@ -78,7 +78,7 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [~] How to Set a Screen Time Passcode That Actually Holds — screen time passcode iPhone — how-to (check overlap with how-to-set-app-limits-on-iphone; check Apple's current wording) (skipped: overlaps how-to-set-app-limits-on-iphone)
 - [~] Night Shift on iPhone: Does It Actually Help You Sleep? — night shift iPhone sleep — point of view (honest evidence; check Apple's current path) (skipped: overlaps your-phone-before-bed)
 - [x] How to Do Side Planks (Start on Your Knees) — side plank — how-to (check overlap with plank-variations-for-beginners; angle: side plank on its own, with a ladder) (2026-12-20, side-plank; published as "How to Do a Side Plank (Start on Your Knees)")
-- [ ] Why Sleeping In on Weekends Makes Monday Worse — sleeping in on weekends — point of view (social jet lag; no diagnosis, point to a doctor for insomnia)
+- [x] Why Sleeping In on Weekends Makes Monday Worse — sleeping in on weekends — point of view (social jet lag; no diagnosis, point to a doctor for insomnia) (2026-12-21, sleeping-in-on-weekends; overlap with how-to-wake-up-early checked: that post has a one-paragraph FAQ, this one owns social jet lag and catch-up sleep)
 - [ ] How to Do Inchworms (Easier Versions for Tight Hamstrings) — inchworm exercise — how-to
 - [ ] How to Use a Focus Mode on iPhone to Work Without Distractions — focus mode iPhone work — how-to (check overlap with iphone-downtime-and-sleep-focus; work focus only)
 - [ ] Do You Really Need 10,000 Steps a Day? — 10000 steps a day — point of view (cite step-count studies honestly; no weight-loss framing)
