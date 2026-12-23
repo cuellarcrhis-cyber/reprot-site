@@ -177,7 +177,10 @@ Also available for variety (use 0–2 per post):
    - app-dont-rot: "Rep Rot, Don't rot. Rep instead." splash
    - app-home: home screen, weekly streak, today's push-ups plan
    - app-triggers: alarms and app limits list
-   - app-pick-trigger: "When should we make you rep?" alarm or app limit
+   - app-wake-rep: new-rule screen, "Wake me at 7:00 AM on every day. It
+     rings until I do 20 push-ups." (the Wake & Rep alarm; current app)
+   - app-new-limit: new-rule screen, "Lock these apps after 30 min a day,
+     until I do 20 push-ups." (a time limit; current app)
    - app-one-set: "20 push-ups. Done." the set that unlocks apps
    - app-rots-prevented: Instagram blocked, "Do 10 push-ups to unlock"
 3. **Stat card** for one key number or rule, sourced in the text:

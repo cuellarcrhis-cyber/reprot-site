@@ -9,6 +9,8 @@ daily routine never needs the originals).
   theme:  <name>.jpg (inline, 960×540, soft blur) and bg-<name>.jpg (cover
   background, 1200×675, heavy blur).
 - App Store screenshots → app-<name>.jpg, cropped to the phone (no caption).
+  app-wake-rep.jpg and app-new-limit.jpg are Simulator captures of the
+  current new-rule editor (2026-12-22), framed to match; not made here.
 """
 
 import sys
@@ -21,7 +23,7 @@ LIB = Path(__file__).resolve().parent.parent / "blog" / "img" / "lib"
 PHOTOS = {"squat": "Male_Squat.png", "pushup": "Male_push_up.png", "plank": "male_plank.png",
           "pullup": "Male_pull_up.png", "crunch": "Male_Crunch.png"}
 SHOTS = {"app-dont-rot": "01-dont-rot", "app-home": "02-every-rep", "app-triggers": "03-triggers",
-         "app-pick-trigger": "04-your-call", "app-one-set": "05-one-set",
+         "app-one-set": "05-one-set",
          "app-rots-prevented": "06-rots-prevented"}
 
 
