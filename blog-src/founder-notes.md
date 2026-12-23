@@ -21,8 +21,20 @@ shapes it. Date each note. Add "private" to a note to keep it out of posts.
 
 ## Notes
 Collected 2026-12-22 from what Crhistian said and decided while building
-Rep Rot (owner approved using them). Still missing, only he can add: why he
-started Rep Rot, and his own worst scrolling habit.
+Rep Rot (owner approved using them). Still missing, only he can add: his
+own worst scrolling habit, and more of the why in his own words.
+
+### How it started
+- (owner, 2026-12-22) Rep Rot started with "the daily reps guy": Skye
+  Mackintosh (@dailyrepsguy, "The 20 Minute Guy"), who films a short workout
+  every single day (day 429 in the Reel the blog cites). That idea, doing
+  your reps daily, is where it began.
+- The first version was called **Fitness Dailies** (daily reps, every day;
+  it's still the app's project name). It became ForgeReps, then Rep Rot,
+  when the idea grew from "do your daily reps" into "your apps stay locked
+  until you do them."
+  (Link and credit Skye when this comes up; use their name, they/them
+  unless their own pronouns are stated.)
 
 ### Building it
 - (2026-12) The hard part wasn't counting reps, it was making the block
