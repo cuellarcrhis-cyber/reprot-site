@@ -236,9 +236,14 @@ Also available for variety (use 0–2 per post):
      until I do 20 push-ups." (a time limit; current app)
    - app-one-set: "20 push-ups. Done." the set that unlocks apps
    - app-rots-prevented: Instagram blocked, "Do 10 push-ups to unlock"
-3. **Stat card** for one key number or rule, sourced in the text:
-   `<div class="stat"><strong>≈5% fitter</strong><span>One sentence of context.</span></div>`
-   Keep the `<strong>` under about 16 characters.
+3. **Stat card**: a callout pulls the reader's eye, so it has to earn it.
+   At most one per page, and zero is fine. Use one only if the number is
+   surprising or changes what the reader will do, and say who was studied:
+   `<div class="stat"><strong>~19 hours/week</strong><span>Average gap between people's guess and their iPhone's Screen Time log (Sewall et al., 2020, 325 iPhone users).</span></div>`
+   Keep the `<strong>` under about 16 characters. Never a slogan ("No last
+   page"), a tip ("Passcode first"), a setting, a guideline everyone knows
+   ("7+ hours" of sleep) or a repeat of the paragraph next to it. If you
+   can't find a number that passes, leave it out.
 
 Alt text describes the image; the caption adds a point, it doesn't repeat
 the paragraph. Look at an existing post for the pattern.

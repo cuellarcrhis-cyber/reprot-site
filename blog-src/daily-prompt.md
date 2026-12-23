@@ -91,8 +91,9 @@ this repository (reprot-site). Follow every step; quality beats speed.
      "where <app> is better" section; no numbered ranking; no other app's
      logo or screenshot; `primary_query:` set and added to keyword-map.md.
    - A header illustration plus 2–4 inline visuals (AI scene / app photo /
-     app screenshot / stat card), spread out, with real alt text and
-     captions. Never images from other sites.
+     app screenshot), spread out, with real alt text and captions. Never
+     images from other sites. A stat card only if it passes WRITING.md's
+     test (surprising or decision-changing, sourced, at most one).
 6b. Make the illustrations (WRITING.md, "Images and visual rhythm"): a
    header (skip it if blog/img/posts/<slug>-header.jpg already exists, or
    the topic line says so) and one or two inline scenes with blog-src/gen_image.py, then look
