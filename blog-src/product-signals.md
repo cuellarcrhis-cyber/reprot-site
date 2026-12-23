@@ -217,3 +217,22 @@ once the owner decides.
   results), 3 (safety: no forced reps on a sore muscle; retention: limit
   stays on), 4 (one setting and a default on an existing screen), 5 (not
   logged; owner to confirm it isn't already planned). → declined 2026-11-25 (owner rejected)
+
+### 2026-12-23 · Does the push-up alarm ring on Silent and in a Focus? · claim gap
+- **From:** alarm-that-makes-you-do-push-ups (brief: briefs/alarm-that-makes-you-do-push-ups.md)
+- **Finding:** The first thing a reader asks of any third-party alarm is
+  whether it rings with Silent mode or a sleep Focus on; none of the top
+  results (all app listings plus one feature article) answers it.
+  product-facts.md doesn't say how Wake & Rep behaves on Silent/Focus,
+  whether it has a snooze, or what happens when the camera can't see you
+  (dark room), so the page tells readers to test once and claims nothing.
+- **Evidence:** Apple iPhone User Guide (iOS 27): the Clock alarm sounds with
+  Silent mode and any Focus on. Apple WWDC25 AlarmKit session: iOS 26 apps
+  can schedule alarms that break through Silent mode and Focus, after the
+  person authorizes the app. SERP review 2026-12-23.
+- **For Rep Rot:** add a line to product-facts.md stating the alarm's
+  behaviour on Silent/Focus, snooze, and low light. If it doesn't already
+  break through Silent and Focus, that is the gap to close; if it does,
+  posts and the App Store text can say so plainly.
+- **Tests:** claim gap (trust: "the alarm will ring"); logged for the owner
+  to confirm.

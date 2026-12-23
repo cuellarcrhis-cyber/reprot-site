@@ -24,7 +24,7 @@ autocomplete, related searches, competitor's own page, owner request)
 - Comparisons/alternatives/roundups are drafts: at most 2 waiting at once.
 
 ## This week
-- [ ] An Alarm That Won't Stop Until You Do Push-Ups — alarm that makes you do push ups / exercise alarm app — use case — App seekers — competitor app pages and App Store search show demand; nobody pairs an alarm with an app blocker (links your-alarm-isnt-too-quiet)
+- [x] An Alarm That Won't Stop Until You Do Push-Ups — alarm that makes you do push ups / exercise alarm app — use case — App seekers — competitor app pages and App Store search show demand; nobody pairs an alarm with an app blocker (links your-alarm-isnt-too-quiet) (2026-12-23, alarm-that-makes-you-do-push-ups; published as "The Alarm That Makes You Do Push-Ups to Turn It Off")
 - [ ] Block Instagram Until You Work Out — block instagram until you work out — use case — App seekers — owner example; ranks with small peer sites only (links how-to-set-app-limits-on-iphone)
 - [ ] Lock Your Apps Until You Go for a Run — app that locks apps until you run / run to unlock apps — use case — App seekers — results are almost only App Store listings; no GPS-checked rival (Lock In, Pro)
 

@@ -56,3 +56,4 @@
 2026-12-19  step-ups-at-home  How to Do Step-Ups at Home (Your Stairs Are the Gym)  (2054 words)
 2026-12-20  side-plank  How to Do a Side Plank (Start on Your Knees)  (1954 words)
 2026-12-21  sleeping-in-on-weekends  Why Sleeping In on Weekends Makes Monday Worse  (2325 words)
+2026-12-23  alarm-that-makes-you-do-push-ups  use case  BoF  The Alarm That Makes You Do Push-Ups to Turn It Off  (1652 words)
