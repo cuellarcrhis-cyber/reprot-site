@@ -96,6 +96,13 @@ def parse(path):
         "cover_alt": meta.get("cover_alt", ""),
         "body": body,
         "minutes": max(1, math.ceil(words / 230)),
+        # Landing pages (LANDING.md): drafts are skipped; competitors adds
+        # the disclosure box and trademark line; one page per primary_query.
+        "type": meta.get("type", ""),
+        "draft": meta.get("status", "").lower() == "draft",
+        "primary_query": meta.get("primary_query", "").strip().lower(),
+        "competitors": [c.strip() for c in meta.get("competitors", "").split(",") if c.strip()],
+        "checked": datetime.date.fromisoformat(meta["checked"]) if meta.get("checked") else None,
     }
 
 
@@ -347,6 +354,26 @@ def about_page():
                 f"{SITE}/blog/about/", "../../", body, f"{SITE}/logo.png")
 
 
+def disclosure(post):
+    """The box at the top of every page that names other apps (LANDING.md)."""
+    if not post["competitors"]:
+        return ""
+    checked = f", checked on {nice_date(post['checked'])}" if post["checked"] else ""
+    return (f'    <aside class="disclosure"><p><strong>We make Rep Rot.</strong> This page is written by our team. '
+            f'We\'ve tried to be fair: facts about other apps come from their App Store listings and websites{checked}, '
+            f'and each one links to its source. Spot something wrong or out of date? Email '
+            f'<a href="mailto:help@reprotapp.com">help@reprotapp.com</a> and we\'ll fix it.</p></aside>\n')
+
+
+def trademarks(post):
+    if not post["competitors"]:
+        return ""
+    names = ", ".join(post["competitors"])
+    return (f'\n    <p class="trademarks">{esc(names)} {"is a trademark" if len(post["competitors"]) == 1 else "are trademarks"} '
+            f'of {"its owner" if len(post["competitors"]) == 1 else "their owners"}. Rep Rot isn\'t affiliated with or endorsed by '
+            f'{"it" if len(post["competitors"]) == 1 else "them"}.</p>')
+
+
 def post_page(post, posts):
     url = f"{SITE}/blog/{post['slug']}/"
     image = f"{SITE}/blog/img/covers/{post['slug']}.jpg"
@@ -382,9 +409,9 @@ def post_page(post, posts):
       {byline(post, "../../")}
     </div>
     <figure class="post-cover"><img src="../img/covers/{post['slug']}.jpg" alt="{esc(cover_alt(post))}" width="1200" height="675"></figure>
-    <div class="prose">
+{disclosure(post)}    <div class="prose">
 {prose(post['body'])}
-    </div>
+    </div>{trademarks(post)}
     {post_footer(post)}
   </article>
 {CTA}
@@ -474,7 +501,18 @@ def sitemap(posts):
 def main():
     today = datetime.date.today()
     posts = [parse(p) for p in sorted(POSTS.glob("*.html"))]
-    posts = [p for p in posts if p["date"] <= today]
+    for draft in (p for p in posts if p["draft"]):
+        print(f"Draft (not published): {draft['slug']}")
+    posts = [p for p in posts if p["date"] <= today and not p["draft"]]
+    owners = {}
+    for p in posts:
+        if p["primary_query"]:
+            if p["primary_query"] in owners:
+                raise SystemExit(f"{p['slug']}: primary_query '{p['primary_query']}' is already owned by "
+                                 f"{owners[p['primary_query']]} (keyword-map.md: one page per search)")
+            owners[p["primary_query"]] = p["slug"]
+        if p["competitors"] and (not p["checked"] or (today - p["checked"]).days > 90):
+            print(f"STALE: {p['slug']} checked {p['checked'] or 'never'} (re-verify its competitor facts)")
     posts.sort(key=lambda p: (p["date"], p["slug"]), reverse=True)
 
     # Remove pages and covers for posts that were deleted or renamed.

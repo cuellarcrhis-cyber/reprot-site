@@ -1,9 +1,12 @@
 # Rep Rot blog: how we write
 
-One post a day on reprotapp.com/blog. The goal is search traffic from people
-who have the problem Rep Rot solves, so every post has to be the best answer
-on the page for its search. Thin, generic, padded posts hurt the whole site:
-if a post wouldn't be worth reading without the Rep Rot plug, don't publish it.
+Three pages a week on reprotapp.com/blog: posts, use-case pages and
+comparison pages. The goal is search traffic from people who have the
+problem Rep Rot solves, weighted toward people already looking for an app to
+fix it (the "App seekers" pillar, LANDING.md). Every page has to be the best
+answer on the page for its search. Thin, generic, padded pages hurt the whole
+site: if a page wouldn't be worth reading without the Rep Rot plug, don't
+publish it.
 
 ## Who we write for
 
@@ -23,12 +26,20 @@ They want something they can do today, not a lecture.
 - Specific beats general: real settings paths, real numbers, real rep
   schemes, real examples ("the 11 p.m. Reels hole", "the snooze button at
   6:10").
-- Two post shapes, alternate them:
+- Page types (topics.md names one per topic):
   1. **How-to** ("How to …"): a precise, step-by-step answer to a search.
      Exact iPhone settings paths, what each option does, what goes wrong.
   2. **Point of view** (a claim as the title, e.g. "Willpower Isn't the
      Problem. Your Phone Is Designed That Way."): an argument with a
      practical takeaway.
+  3. **Use case** ("Block Instagram Until You Work Out"): someone wants to
+     do one specific thing today; show it with Rep Rot and without it.
+  4. **Comparison**, 5. **Alternatives**, 6. **Roundup**: pages that name
+     other apps; always drafts for the owner.
+  Types 3–6 follow LANDING.md (templates, criteria, fairness rules).
+- Funnel: every topic is BoF (looking for an app: types 3–6), MoF (trying to
+  fix it with settings or habits: screen-time how-tos) or ToF (general
+  habits, mornings, training). topics.md sets the ratio.
 
 ## Structure
 
@@ -74,18 +85,32 @@ page (blog/about/) explains how posts are made.
 - Don't overclaim Rep Rot. It can't see which apps you block or your usage
   (Screen Time privacy), it doesn't record video, and Screen Time limits can
   be bypassed by someone determined. Say so when relevant; honesty sells.
-- Never name or disparage competitor apps by name.
+- Other apps: name them only on use-case, comparison, alternatives and
+  roundup pages (LANDING.md), or in one neutral factual line in a post
+  (e.g. "Brick uses a physical tag"). Never disparage them. Every claim about
+  another app comes from blog-src/competitors/<app>.md (a source link opened
+  that day and a checked date); if it isn't in the sheet, it isn't on the
+  page. No logos, screenshots or UI of other apps; no invented ratings;
+  nothing about their internals, users or plans.
+- Rep Rot facts come only from blog-src/product-facts.md. Never describe a
+  feature that isn't listed there.
+- On use-case and comparison pages Rep Rot is the subject, not a closing
+  plug: describe it in the body with the same honesty. Don't add another
+  button; the build adds the card.
 
 ## SEO checklist
 
-- One clear search intent per post; don't target a phrase an existing post
-  already covers (check `topics.md` and `posts/`).
+- One clear search intent per page, and one page per search: check
+  blog-src/keyword-map.md (and `posts/`) before targeting a phrase. A page
+  that already ranks for a phrase keeps it; link to it instead of competing.
+  Put the phrase in the header as `primary_query:`; the build fails if two
+  live pages share one.
 - Main phrase in the title, the first 100 words and one `<h2>`; variants
   elsewhere, never stuffed.
 - Answer the question early (first section), then go deeper.
 - Tags: 1–3 from: Screen Time, Habits, Focus, Sleep & Mornings,
   Bodyweight Training, Push-Ups, Squats, Plank, Pull-Ups, Sit-Ups,
-  Beginners, iPhone Tips, Motivation.
+  Beginners, iPhone Tips, Motivation, App Blockers, Use Cases, Comparisons.
 
 ## File format
 
@@ -100,6 +125,12 @@ date: YYYY-MM-DD
 tags: Screen Time, iPhone Tips
 -->
 ```
+
+Landing-page header lines (LANDING.md): `type:` (how-to, point of view, use
+case, comparison, alternatives, roundup), `primary_query:`, `status: draft`
+(the build skips the page), `competitors:` (comma-separated app names; the
+build adds the disclosure and trademark lines) and `checked: YYYY-MM-DD`
+(when the competitor facts were verified).
 
 Header line `cover_alt:` is required whenever the post has an AI header
 (blog/img/posts/<slug>-header.jpg): one sentence describing the picture

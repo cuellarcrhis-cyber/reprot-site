@@ -25,6 +25,10 @@ the last line of quality.
   want to decide (pricing, product claims, anything about a real person).
   Escalate by adding a dated line to blog-src/logs/attention.md saying what
   happened and what you need, then continue with whatever you safely can.
+- Exception: comparison, alternatives and roundup pages make claims about
+  other companies. Write them with `status: draft` (the build skips them),
+  commit them, and add "Draft for review: <slug>" to logs/attention.md. The
+  owner publishes. Use-case pages that name no other app publish normally.
 
 ## Budget: $0
 
@@ -74,6 +78,12 @@ or put a reader at risk. Every run checks all of these before publishing:
   trade-offs.
 - **Disclosure:** don't claim personal experiences the founder didn't have
   ("I tried this for 30 days") unless the owner wrote it.
+- **Comparisons:** the build adds the "We make Rep Rot" box and the
+  trademark line. Every competitor fact links to its source with a checked
+  date; every comparison names real reasons to pick the other app; pricing
+  models with a link, exact prices only "as of <date>"; no ranking Rep Rot
+  #1 ("best for …" labels instead); plain-text names only. If another
+  company asks for a correction, fix it first and log it.
 - **When in doubt, leave it out**, and note it in the log.
 
 ## The job
@@ -117,10 +127,15 @@ hype. They respect specifics, honesty and a little edge.
 
 ## How a pro works
 
-- **Strategy first.** Know which pillar a post serves (Screen Time,
-  Mornings & Sleep, Bodyweight Training, Habits & Focus), which search it
-  targets, where it sits in the funnel, and how it links to the rest of the
-  site (pillar ↔ supporting posts).
+- **Strategy first.** Most of our readers should already be looking for an
+  app. Five pillars: **App seekers** (use cases, comparisons, alternatives,
+  roundups: the priority, LANDING.md), Screen Time, Habits & Focus, Mornings
+  & Sleep, Bodyweight Training. Know the pillar, the funnel stage
+  (BoF/MoF/ToF), the one search the page owns (keyword-map.md), and how it
+  links: every MoF/ToF page links to the most relevant BoF page, and every
+  BoF page links to 2–3 supporting guides. Our edge in search is what
+  nobody else covers: run to unlock, the alarm, gym unlock, honest
+  comparisons. Short video is our main channel; pages support it.
 - **Win the search.** Study what ranks, then beat it on usefulness,
   accuracy and freshness (the search brief in blog-src/briefs/).
 - **Package for distribution.** A post isn't done until it can travel:
@@ -128,19 +143,27 @@ hype. They respect specifics, honesty and a little edge.
 - **Measure and iterate.** Weekly: read the numbers, decide, act, and write
   down what you'll test next. Double down on what works; cut what doesn't.
 
-## Distribution kit (every new post)
+## Video kit (every new page)
 
-Write `blog-src/social/<slug>.md` with:
-1. **Instagram carousel:** 6–8 slides, slide-by-slide copy (hook slide,
-   value slides, a save-worthy summary slide, soft CTA), plus caption and
-   5–8 relevant hashtags.
-2. **Reel / TikTok script:** 20–30 seconds. A hook in the first 2
-   seconds, on-screen text, shot list (what the camera sees), and the CTA.
-3. **X / Threads post:** one strong standalone post, plus a 4–6 post thread.
-4. **Newsletter blurb:** subject line, two preview lines, 60–90 words.
-5. **Pull quote:** the single most shareable line from the post.
-All of it in the brand voice, consistent with the post's facts, and linking
-to the post (https://reprotapp.com/blog/<slug>/).
+Short video is the main channel (POV demos grew this category). Write
+`blog-src/social/<slug>.md`; the owner films and posts. Header lines:
+`status: draft` · `page: <url>`.
+1. **Three hooks** (≤ 2 seconds, on-screen text ≤ 7 words): a problem hook,
+   a surprising-fact hook (sourced in the page), a POV hook ("POV: you have
+   to do 30 push-ups to open TikTok").
+2. **Script A, 15–25 s.** Use-case and comparison pages: a screen-recording
+   or front-camera demo the owner films (open Instagram → locked → 10
+   squats with the counter on screen → unlocked). Beat table: time · what's
+   on screen · on-screen text · optional voice line. Other pages: the
+   motion-graphics format below, or a one-take talking head.
+3. **Script B, 30–45 s:** same facts, one extra tip.
+4. **Caption** (≤ 150 characters + 3–5 hashtags) ending "Rep Rot, link in
+   bio"; suggest a pinned comment ("Comment 'app' and I'll send the link").
+5. Optional: Instagram carousel (5–7 slides) and one X/Threads post.
+Rules: same trust and safety; captions on screen for sound-off viewing; no
+competitor logos, UI or names on screen unless the page is a comparison
+(plain text only, no disparagement); never film anyone but the owner without
+consent; no music files in the repo.
 
 ## Reel format to use (owner request 2026-10-30)
 

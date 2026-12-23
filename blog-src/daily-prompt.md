@@ -4,14 +4,21 @@ this repository (reprot-site). Follow every step; quality beats speed.
 
 0. Read blog-src/MARKETING.md first and work to that standard: you are
    Rep Rot's head of content marketing.
-1. Read blog-src/WRITING.md (the rules) and blog-src/topics.md (the queue). Read
-   2–3 existing posts in blog-src/posts/ to match the voice and avoid repeating
-   them.
+1. Read blog-src/WRITING.md (the rules), blog-src/LANDING.md (landing-page
+   templates), blog-src/product-facts.md (the only source for Rep Rot facts),
+   blog-src/keyword-map.md and blog-src/topics.md (the queue and ratio). Read
+   2–3 existing posts in blog-src/posts/ to match the voice and avoid
+   repeating them.
 2. If a post in blog-src/posts/ already has today's date in its header, stop
    and print "Already posted today." Do nothing else.
-3. Take the first unchecked topic in topics.md. If it overlaps an existing
-   post, skip it (mark it "- [~] … (skipped: overlaps <slug>)") and take
-   the next.
+3. Take the first unchecked topic under "## This week" in topics.md. If
+   that's empty, pick by the ratio in topics.md (look at the last 3 lines of
+   logs/published.md and take the first unchecked topic from the queue
+   that's behind). If it overlaps an existing page or another page's phrase
+   in keyword-map.md, skip it (mark it "- [~] … (skipped: overlaps
+   <slug>)") and take the next. Comparison, alternatives and roundup topics
+   are drafts (LANDING.md); if 2 drafts already wait in logs/attention.md,
+   take a use-case or MoF topic instead.
 4. Size up the competition, then research. Write a short brief to
    blog-src/briefs/<slug>.md before drafting:
    a. Search the main phrase and 1–2 close variants (WebSearch). Open the
@@ -36,7 +43,14 @@ this repository (reprot-site). Follow every step; quality beats speed.
    universities, Apple support pages for any iPhone steps (current iOS
    wording), official guidelines. At least 3 solid sources. If a fact
    can't be verified, leave it out.
-   g. Product signal: end the brief with a "## Product signal" section.
+   g. Pages that name another app: update blog-src/competitors/<app>.md
+      from its App Store listing and official site, opened today with
+      WebFetch (never from search-result summaries). Each fact gets its link
+      and "checked YYYY-MM-DD". If you can't open them today, don't write
+      the page: mark the topic "- [~] … (deferred: couldn't verify <app>)",
+      take the next topic, and log it in logs/attention.md.
+   h. Rep Rot facts come only from blog-src/product-facts.md.
+   i. Product signal: end the brief with a "## Product signal" section.
       Read blog-src/product-signals.md (the criteria, and the log so you
       don't repeat it). In 2–4 lines: what this research says about the
       problem Rep Rot solves, and a verdict: none, note, candidate or
@@ -45,8 +59,9 @@ this repository (reprot-site). Follow every step; quality beats speed.
       a full entry to the log in product-signals.md (and a one-line note
       when it adds to an existing one). Public repo: findings and evidence
       only, never plans, prices or metrics.
-5. Write blog-src/posts/<slug>.html in the exact format WRITING.md describes,
-   dated today. Link 2–3 relevant earlier posts with ../<slug>/ (only slugs
+5. Write blog-src/posts/<slug>.html in the exact format WRITING.md describes
+   (and LANDING.md for use-case, comparison, alternatives and roundup pages,
+   with their header lines), dated today. Link 2–3 relevant earlier posts with ../<slug>/ (only slugs
    that exist in blog-src/posts/).
 6. Review it against this list and fix anything that fails:
    - Opening is a specific scene, not a definition or a generality.
@@ -61,6 +76,10 @@ this repository (reprot-site). Follow every step; quality beats speed.
    - The post has `cover_alt:` describing its AI header, and every inline
      image has real alt text.
    - Description is 140–160 characters.
+   - Landing pages: the "without an app" method and the limits are there;
+     every claim about another app traces to its competitors/ sheet; a real
+     "where <app> is better" section; no numbered ranking; no other app's
+     logo or screenshot; `primary_query:` set and added to keyword-map.md.
    - A header illustration plus 2–4 inline visuals (AI scene / app photo /
      app screenshot / stat card), spread out, with real alt text and
      captions. Never images from other sites.
@@ -76,15 +95,17 @@ this repository (reprot-site). Follow every step; quality beats speed.
    no errors. If it says Pillow is missing, run  pip install pillow  first.
    Check the post has its cover in blog/img/covers/ and 2–4 inline visuals
    as WRITING.md describes.
-8. In topics.md, check off the topic: "- [x] … (YYYY-MM-DD, <slug>)". If
-   fewer than 10 unchecked topics remain, research and append 10 new ones
-   people actually search for, in the same format, mixing how-to and point
-   of view across screen time, mornings/sleep and bodyweight training.
-8b. Write the distribution kit for the post (MARKETING.md, "Distribution
-   kit") to blog-src/social/<slug>.md. Same trust-and-safety rules: no
+8. In topics.md, check off the topic: "- [x] … (YYYY-MM-DD, <slug>)" (add
+   "[draft]" for drafts) and update its line in keyword-map.md. If the BoF
+   or MoF queue has fewer than 5 unchecked topics, research and append 5 for
+   that queue in the same format. A BoF topic needs evidence people search
+   it (autocomplete, related searches, the phrase on competitors' own pages
+   or App Store reviews, or Search Console); don't invent demand.
+8b. Write the video kit for the page (MARKETING.md, "Video kit") to
+   blog-src/social/<slug>.md. Same trust-and-safety rules: no
    health promises, credit creators, no hype that the post doesn't support.
 9. Append one line to blog-src/logs/published.md:
-   "YYYY-MM-DD  <slug>  <title>  (<word count> words)".
+   "YYYY-MM-DD  <slug>  <type>  <BoF|MoF|ToF>  <title>  (<word count> words)" (add "[draft]" for drafts).
    If the verdict was candidate or claim gap, end your final message with
    "PRODUCT SIGNAL: <title>" so the owner sees it.
 
@@ -93,8 +114,9 @@ this repository (reprot-site). Follow every step; quality beats speed.
     If the push is rejected, git pull --rebase origin main, rebuild, and
     push again.
 
-Only change blog-src/ and the files the build script writes. Don't edit
-Website/*.html by hand.
+Only change blog-src/ and the files the build script writes. Don't
+hand-edit generated files (blog/, support/, privacy/, sitemap.xml,
+robots.txt) or the owner's index.html.
 
 Run autonomously (MARKETING.md, "Autonomy"): never wait for approval; if you
 hit something that needs the owner, add a line to blog-src/logs/attention.md and

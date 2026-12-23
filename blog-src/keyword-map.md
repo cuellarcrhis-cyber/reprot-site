@@ -1,0 +1,19 @@
+# Keyword map: one page per search
+
+`phrase → page → status (queued / draft / live) → supporting pages`
+Before targeting a phrase, check here. A page that already ranks for a
+phrase keeps it; other pages link to it instead of competing. Add a line
+when a topic is queued; update it when the page is drafted or goes live.
+The build fails if two live pages share a primary_query.
+
+## Live (existing posts that own a phrase)
+- iphone app limits → /blog/how-to-set-app-limits-on-iphone/ → live
+- how to stop doomscrolling → /blog/how-to-stop-doomscrolling-on-iphone/ → live
+- how to check screen time on iphone → /blog/how-to-check-screen-time-on-iphone/ → live
+- how to get out of bed in the morning → /blog/your-alarm-isnt-too-quiet/ → live
+- how many push-ups a day → /blog/how-many-push-ups-a-day/ → live
+
+## App seekers (BoF)
+- alarm that makes you do push ups → (queued) → supports: your-alarm-isnt-too-quiet
+- block instagram until you work out → (queued) → supports: how-to-set-app-limits-on-iphone
+- app that locks apps until you run → (queued) → supports: how-to-stay-consistent-with-working-out

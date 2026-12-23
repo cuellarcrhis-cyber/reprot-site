@@ -1,17 +1,76 @@
 # Topic backlog
 
-The daily job takes the first unchecked topic, writes it, and checks it off
-with the date and slug. Add new ideas at the bottom; reorder freely. Keep a
-mix of how-to and point-of-view, and of screen time / mornings / training.
+The weekly review fills "This week" with the next 3 topics (Mon, Wed, Fri)
+by the ratio below. The daily run takes the first unchecked item there; if
+it's empty, it picks by the ratio. Check off as
+"- [x] … (YYYY-MM-DD, <slug>)" ("[draft]" for drafts). Owner switched the
+blog to app seekers on 2026-12-22 (LANDING.md).
 
-Format: `- [ ] Working title — main search phrase — shape`
+Format:
+`- [ ] Working title — main search phrase — type — pillar — evidence`
+type: how-to | point of view | use case | comparison | alternatives | roundup
+evidence: where the demand comes from (Search Console N impressions,
+autocomplete, related searches, competitor's own page, owner request)
 
-## Queue
+## Ratio
+- Phase 1 (now until 15 BoF pages are live, about 6–8 weeks): 2 BoF + 1
+  MoF-or-refresh per week. No new ToF training how-tos unless Search Console
+  shows demand or the page supports a use-case page (push-ups, squats,
+  sit-ups, pull-ups, plank: the moves Rep Rot counts).
+- Phase 2 (after that): 1 BoF : 1 MoF : 1 ToF or refresh; the weekly memo
+  can propose another ratio, the owner decides.
+- Uncontested angles first (nobody else covers them): run to unlock, the
+  alarm, gym unlock, pull-up/plank to unlock, lifetime with no subscription.
+- Comparisons/alternatives/roundups are drafts: at most 2 waiting at once.
 
+## This week
+- [ ] An Alarm That Won't Stop Until You Do Push-Ups — alarm that makes you do push ups / exercise alarm app — use case — App seekers — competitor app pages and App Store search show demand; nobody pairs an alarm with an app blocker (links your-alarm-isnt-too-quiet)
+- [ ] Block Instagram Until You Work Out — block instagram until you work out — use case — App seekers — owner example; ranks with small peer sites only (links how-to-set-app-limits-on-iphone)
+- [ ] Lock Your Apps Until You Go for a Run — app that locks apps until you run / run to unlock apps — use case — App seekers — results are almost only App Store listings; no GPS-checked rival (Lock In, Pro)
+
+## Queue: BoF (App seekers)
+### Use cases (publish directly when they name no other app)
+- [ ] Lock Your Apps Until You Go to the Gym — app that locks apps until gym — use case — App seekers — only gym check-in app homepages rank (Lock In gym timer, Pro)
+- [ ] Earn Screen Time by Exercising (for Adults) — earn screen time with exercise — use case — App seekers — category hub phrase; adults only, not parental control
+- [ ] Do Pull-Ups (or Hold a Plank) to Unlock Your Apps — pull up to unlock apps / plank to unlock phone — use case — App seekers — almost no competition; links the pull-up and plank posts
+- [ ] Block TikTok Until You Exercise — block tiktok until you exercise — use case — App seekers — only if 40% is TikTok-specific (its settings, the web loophole); else a section of the Instagram page
+- [ ] Screen Time Limits Too Easy to Ignore? Make Them Cost Something — screen time ignore limit / app blocker you can't bypass — use case — App seekers — problem-aware; builds on how-to-set-app-limits-on-iphone (don't compete with it)
+### Comparisons and alternatives (drafts)
+- [ ] Rep Rot vs Screen Time: Do You Need an App? — screen time vs app blocker — comparison — App seekers — names Apple only; the most honest page we can make
+- [ ] Pushscroll Alternatives — pushscroll alternative — alternatives — App seekers — category leader; little editorial coverage
+- [ ] Opal Alternatives — opal alternatives — alternatives — App seekers — high intent; include free Screen Time, one sec, ScreenZen, Brick
+- [ ] Brick Alternatives (No Hardware) — brick alternative — alternatives — App seekers — physical tag vs your body as the key
+- [ ] one sec Alternatives (and When one sec Is the Better Pick) — one sec alternatives — alternatives — App seekers — cite one sec's own study honestly
+- [ ] ScreenZen Alternatives — screenzen alternatives — alternatives — App seekers — ScreenZen is free; say so plainly
+- [ ] App Blockers With a Lifetime Price (No Subscription) — lifetime app blocker no subscription — alternatives — App seekers — after launch pricing is set in product-facts.md
+### Roundups (drafts)
+- [ ] Apps That Make You Exercise to Unlock Your Phone — app that makes you exercise to unlock apps / push up app blocker — roundup — App seekers — the core category page; every direct rival plus Rep Rot (ours)
+
+## Queue: MoF (Screen Time / Habits & Focus: settings and habits that end in "an app can enforce this")
+- [ ] How to Block Apps on iPhone (With and Without an App) — how to block apps on iphone — how-to — Screen Time — check overlap with how-to-set-app-limits-on-iphone
+- [ ] How to Lock Apps on iPhone — lock apps iphone — how-to — Screen Time — Face ID lock vs time limits vs Rep Rot
+- [ ] How to Use a Focus Mode on iPhone to Work Without Distractions — focus mode iPhone work — how-to (check overlap with iphone-downtime-and-sleep-focus; work focus only)
+- [ ] How to Hide Apps on iPhone (and Whether It Helps You Scroll Less) — hide apps iPhone — how-to (check Apple's current steps; privacy note)
+- [ ] Why You Check Your Phone Without Thinking — why do I keep checking my phone — point of view (habit loops, cues; no "addiction" labels)
+- [ ] How to Turn Off Autoplay on Instagram, YouTube and TikTok — turn off autoplay — how-to (check each app's current settings path; don't disparage the apps)
+- [ ] How to Fall Asleep Without Your Phone — how to fall asleep without phone — how-to (check overlap with your-phone-before-bed and revenge-bedtime-procrastination; point to a doctor for insomnia)
+- [ ] How Often Do You Really Pick Up Your Phone? — how many times a day do people check their phone — point of view (verify any pickup stats from primary sources only; Screen Time Pickups path)
+- [ ] How to Use Screen Time Downtime for Weekday Evenings — downtime iPhone schedule — how-to (check overlap with iphone-downtime-and-sleep-focus; angle: evenings, not bedtime)
+
+## Queue: ToF (Mornings & Sleep, Bodyweight Training, general habits; paused in phase 1)
+- [ ] How to Do Inchworms (Easier Versions for Tight Hamstrings) — inchworm exercise — how-to
+- [ ] Do You Really Need 10,000 Steps a Day? — 10000 steps a day — point of view (cite step-count studies honestly; no weight-loss framing)
+- [ ] How to Do Bear Crawls at Home — bear crawl exercise — how-to (wrist notes; link push-ups-wrist-pain)
+- [ ] How to Do a Wall Sit (and How Long to Hold It) — wall sit — how-to (beginner hold times; knee notes; check overlap with no-equipment-leg-workout)
+- [ ] How to Do Pike Push-Ups (a Shoulder Move With No Weights) — pike push ups — how-to (scale-downs; wrist and shoulder notes; link push-ups-wrist-pain)
+- [ ] Is It Bad to Work Out Right After Waking Up? — working out right after waking up — point of view (warm-up, safety; no medical claims)
+- [ ] How to Do Burpees for Beginners (No Jump Version First) — burpees for beginners — how-to (step-back version; check overlap with mountain-climbers)
+- [ ] How to Do Jumping Jacks Quietly (Low-Impact Versions for Apartments) — low impact jumping jacks — how-to (no-jump version; knee and pelvic-floor notes as "check with a doctor")
+
+## Done (blog)
 - [x] How Long Does It Take to Refocus After a Notification? — how long to refocus after interruption / flow state — point of view (owner request 2026-10-30, from an @blankspacesapp reel. Fact-check: the reel's '15 minutes to flow' and 'beta to alpha brainwaves' claims are popular but weakly supported; use solid research such as Gloria Mark's interruption studies and say what isn't known. Don't name the other app. Done 2026-10-31, how-long-to-refocus-after-a-notification)
 - [x] The Phone Is the Enemy of Focus: Brian Chesky's Big-Screen Rule — how to focus better / phone and focus — point of view (2026-10-29, phone-is-the-enemy-of-focus; from a Silicon Valley Girl Podcast clip)
 - [x] How to Stay Consistent With Working Out: Adjust, Don't Miss — how to stay consistent with working out — point of view (2026-10-29, how-to-stay-consistent-with-working-out; inspired by @sober.fitness and @dailyrepsguy)
-
 - [x] How to Stop Doomscrolling on iPhone (Without Deleting Your Apps) — how to stop doomscrolling — how-to (2026-10-29, how-to-stop-doomscrolling-on-iphone)
 - [x] Exercise Snacks: Why One-Minute Workouts Count — exercise snacks — point of view (2026-10-29, exercise-snacks)
 - [x] Your Alarm Isn't Too Quiet. Your Bed Is Too Easy. — how to get out of bed in the morning — point of view (2026-10-30, your-alarm-isnt-too-quiet; slug: your-alarm-isnt-too-quiet; header already made as a one-time halftone collage: blog/img/posts/your-alarm-isnt-too-quiet-header.jpg — keep it, don't generate a header; inline images as usual)
@@ -79,18 +138,3 @@ Format: `- [ ] Working title — main search phrase — shape`
 - [~] Night Shift on iPhone: Does It Actually Help You Sleep? — night shift iPhone sleep — point of view (honest evidence; check Apple's current path) (skipped: overlaps your-phone-before-bed)
 - [x] How to Do Side Planks (Start on Your Knees) — side plank — how-to (check overlap with plank-variations-for-beginners; angle: side plank on its own, with a ladder) (2026-12-20, side-plank; published as "How to Do a Side Plank (Start on Your Knees)")
 - [x] Why Sleeping In on Weekends Makes Monday Worse — sleeping in on weekends — point of view (social jet lag; no diagnosis, point to a doctor for insomnia) (2026-12-21, sleeping-in-on-weekends; overlap with how-to-wake-up-early checked: that post has a one-paragraph FAQ, this one owns social jet lag and catch-up sleep)
-- [ ] How to Do Inchworms (Easier Versions for Tight Hamstrings) — inchworm exercise — how-to
-- [ ] How to Use a Focus Mode on iPhone to Work Without Distractions — focus mode iPhone work — how-to (check overlap with iphone-downtime-and-sleep-focus; work focus only)
-- [ ] Do You Really Need 10,000 Steps a Day? — 10000 steps a day — point of view (cite step-count studies honestly; no weight-loss framing)
-- [ ] How to Do Bear Crawls at Home — bear crawl exercise — how-to (wrist notes; link push-ups-wrist-pain)
-- [ ] How to Hide Apps on iPhone (and Whether It Helps You Scroll Less) — hide apps iPhone — how-to (check Apple's current steps; privacy note)
-- [ ] How to Do a Wall Sit (and How Long to Hold It) — wall sit — how-to (beginner hold times; knee notes; check overlap with no-equipment-leg-workout)
-- [ ] Why You Check Your Phone Without Thinking — why do I keep checking my phone — point of view (habit loops, cues; no "addiction" labels)
-- [ ] How to Do Pike Push-Ups (a Shoulder Move With No Weights) — pike push ups — how-to (scale-downs; wrist and shoulder notes; link push-ups-wrist-pain)
-- [ ] How to Turn Off Autoplay on Instagram, YouTube and TikTok — turn off autoplay — how-to (check each app's current settings path; don't disparage the apps)
-- [ ] Is It Bad to Work Out Right After Waking Up? — working out right after waking up — point of view (warm-up, safety; no medical claims)
-- [ ] How to Do Burpees for Beginners (No Jump Version First) — burpees for beginners — how-to (step-back version; check overlap with mountain-climbers)
-- [ ] How to Fall Asleep Without Your Phone — how to fall asleep without phone — how-to (check overlap with your-phone-before-bed and revenge-bedtime-procrastination; point to a doctor for insomnia)
-- [ ] How Often Do You Really Pick Up Your Phone? — how many times a day do people check their phone — point of view (verify any pickup stats from primary sources only; Screen Time Pickups path)
-- [ ] How to Do Jumping Jacks Quietly (Low-Impact Versions for Apartments) — low impact jumping jacks — how-to (no-jump version; knee and pelvic-floor notes as "check with a doctor")
-- [ ] How to Use Screen Time Downtime for Weekday Evenings — downtime iPhone schedule — how-to (check overlap with iphone-downtime-and-sleep-focus; angle: evenings, not bedtime)
