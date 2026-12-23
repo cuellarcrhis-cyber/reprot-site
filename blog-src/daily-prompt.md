@@ -102,7 +102,10 @@ this repository (reprot-site). Follow every step; quality beats speed.
    key or the API fails twice, skip the illustrations (the build falls back
    to the title cover) and say so in the final message.
 7. Run: python3 blog-src/build_blog.py   It must print the new post count with
-   no errors. If it says Pillow is missing, run  pip install pillow  first.
+   no errors. If it prints "LONG: <slug>", cut the page to its limit
+   (WRITING.md, length by type): remove the weakest section or repeated
+   points first, never the safety notes, sources or the no-app method;
+   then build again until the warning is gone. If it says Pillow is missing, run  pip install pillow  first.
    Check the post has its cover in blog/img/covers/ and 2–4 inline visuals
    as WRITING.md describes.
 8. In topics.md, check off the topic: "- [x] … (YYYY-MM-DD, <slug>)" (add

@@ -66,6 +66,13 @@ TAG_PHOTOS = {"Squats": "squat", "Push-Ups": "pushup", "Plank": "plank",
               "Pull-Ups": "pullup", "Sit-Ups": "crunch"}
 
 
+# Word limits by page type (WRITING.md, "Length by type"); pages dated
+# before the rule are left alone.
+LENGTH_LIMITS = {"use case": 900, "how-to": 1100, "point of view": 1400,
+                 "comparison": 1300, "alternatives": 1300, "roundup": 1300}
+LENGTH_RULES_FROM = datetime.date(2026, 12, 23)
+
+
 def parse(path):
     text = path.read_text(encoding="utf-8")
     match = re.match(r"\s*<!--(.*?)-->\s*(.*)", text, re.S)
@@ -96,6 +103,7 @@ def parse(path):
         "cover_alt": meta.get("cover_alt", ""),
         "body": body,
         "minutes": max(1, math.ceil(words / 230)),
+        "words": words,
         # Landing pages (LANDING.md): drafts are skipped; competitors adds
         # the disclosure box and trademark line; one page per primary_query.
         "type": meta.get("type", ""),
@@ -511,6 +519,9 @@ def main():
                 raise SystemExit(f"{p['slug']}: primary_query '{p['primary_query']}' is already owned by "
                                  f"{owners[p['primary_query']]} (keyword-map.md: one page per search)")
             owners[p["primary_query"]] = p["slug"]
+        limit = LENGTH_LIMITS.get(p["type"] or "how-to")
+        if p["date"] >= LENGTH_RULES_FROM and limit and p["words"] > limit:
+            print(f"LONG: {p['slug']} has {p['words']} words; the limit for a {p['type'] or 'how-to'} is {limit} (WRITING.md)")
         if p["competitors"] and (not p["checked"] or (today - p["checked"]).days > 90):
             print(f"STALE: {p['slug']} checked {p['checked'] or 'never'} (re-verify its competitor facts)")
     posts.sort(key=lambda p: (p["date"], p["slug"]), reverse=True)

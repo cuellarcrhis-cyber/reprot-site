@@ -37,7 +37,8 @@ qualified. We write in two registers depending on the page.
   push back, add what it misses. Don't reduce studies to stat cards.
 - Few headings (2–4), only where the argument turns. No TL;DR.
 - Admit uncertainty and change of mind. It builds more trust than polish.
-- 900–1,600 words. End when the argument is made.
+- 900–1,400 words (engagement drops after about a 7-minute read). End when
+  the argument is made.
 
 **2. Guides (how-to, use-case and comparison pages).** Still written by a
 person, but the reader came for an answer, so make it easy to find.
@@ -46,7 +47,11 @@ person, but the reader came for an answer, so make it easy to find.
 - Steps, tables and settings paths are welcome; prose between them sounds
   like someone who has done it, with judgment ("skip this one", "this is
   the setting that matters").
-- 800–1,400 words for most guides. Longer only if the topic needs it.
+- Length by type (readers scan about 20% of a page, mostly on phones;
+  Google doesn't reward length): use case 600–900 words; how-to 700–1,100;
+  comparison / alternatives / roundup 900–1,300. These are hard limits: the
+  build warns when a page is over, and an over-long page gets cut before
+  publishing, not padded or excused.
 
 **Both registers**
 - Plain words, specific details: real settings paths, real numbers, real
