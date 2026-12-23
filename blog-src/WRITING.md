@@ -14,18 +14,63 @@ People who scroll more than they want to, can't get out of bed, or keep
 meaning to "start working out." Mostly 18–35, iPhone users, not gym people.
 They want something they can do today, not a lecture.
 
-## Voice (modeled on liinks.co/blog)
+## Voice: a person who knows the subject, not a template
 
-- Second person, direct, a little contrarian. Open on a scene the reader
-  recognizes, then name the real problem in one line.
-  > You set a 30-minute limit on TikTok. You hit it at 9:40. You tapped
-  > "Ignore Limit" at 9:40 and four seconds.
-- Short paragraphs: one to three sentences. Short sentences. Plain words.
-- Confident, warm, never preachy or shame-y. No "in today's fast-paced world",
-  no "let's dive in", no "game-changer", no "unlock your potential", no emoji.
-- Specific beats general: real settings paths, real numbers, real rep
-  schemes, real examples ("the 11 p.m. Reels hole", "the snooze button at
-  6:10").
+Owner's direction (2026-12-22): posts read as AI because every one has the
+same shape and tics, and nobody is in them. The model is Stratechery
+(stratechery.com): one person thinking out loud, an argument built
+paragraph by paragraph, sources quoted and reacted to, opinions stated and
+qualified. We write in two registers depending on the page.
+
+**1. Essays (point-of-view pages).** Written as the founder, Crhistian.
+- First person where it's honest: "I think", "I was wrong about", "what
+  surprised me". Opinions and analysis are fine. Experiences, anecdotes,
+  tester stories and numbers from building Rep Rot come only from
+  blog-src/founder-notes.md, never invented. If the notes have nothing for
+  the topic, write the analysis without personal stories.
+- One argument per essay. Say the thesis early, then earn it: each
+  paragraph moves the argument forward and connects to the last ("because",
+  "which means", "the catch is").
+- Paragraphs of 3–6 sentences are normal. Vary sentence length naturally;
+  no strings of short dramatic fragments.
+- Quote a source at length when it matters, then respond to it: agree,
+  push back, add what it misses. Don't reduce studies to stat cards.
+- Few headings (2–4), only where the argument turns. No TL;DR.
+- Admit uncertainty and change of mind. It builds more trust than polish.
+- 900–1,600 words. End when the argument is made.
+
+**2. Guides (how-to, use-case and comparison pages).** Still written by a
+person, but the reader came for an answer, so make it easy to find.
+- Answer the search in the first paragraph, plainly. No scene setup first.
+- Headings where a reader would scan for them, not a fixed count.
+- Steps, tables and settings paths are welcome; prose between them sounds
+  like someone who has done it, with judgment ("skip this one", "this is
+  the setting that matters").
+- 800–1,400 words for most guides. Longer only if the topic needs it.
+
+**Both registers**
+- Plain words, specific details: real settings paths, real numbers, real
+  examples. Warm, direct, never preachy or shame-y.
+- Talk with the reader, not at them: "you" where it's natural, not in every
+  sentence.
+- Vary openings across posts. A scene is one option; so are a claim, a
+  question someone asked, a number, a source, or straight to the answer.
+- Banned (they read as machine-written):
+  - "That's not X. It's Y." / "It isn't X, it's Y." / "not because X, but
+    because Y" as a rhetorical move
+  - "Here's what / Here's how / Here's the thing" and "Let's…"
+  - Timestamp openings ("6:10 a.m. The alarm goes off.")
+  - Runs of one-line paragraphs or 1–4 word fragments for effect ("Again."
+    "It doesn't.")
+  - Triplets for rhythm ("fast, cheap and easy") unless they're real items
+  - "The honest catch:", "The truth is", "The good news:" reveals
+  - Ending every post with the tagline; use "Don't rot. Rep instead." at most
+    once a month across the blog
+  - Also: "in today's fast-paced world", "let's dive in", "game-changer",
+    "unlock your potential", emoji
+- Before finishing, read the page aloud in your head. If a sentence sounds
+  like a caption or an ad, rewrite it as you'd say it to a friend.
+
 - Page types (topics.md names one per topic):
   1. **How-to** ("How to …"): a precise, step-by-step answer to a search.
      Exact iPhone settings paths, what each option does, what goes wrong.
@@ -45,16 +90,19 @@ They want something they can do today, not a lecture.
 
 - Title: under ~65 characters, contains the main search phrase naturally.
 - Description (meta): 140–160 characters, says what the reader gets.
-- 1,000–2,000 words. Long enough to fully answer the search, no padding.
-- Opening: 3–6 short paragraphs, no heading.
-- 4–7 `<h2>` sections with plain, specific headings (sentence case). `<h3>`
-  only if needed. Use `<hr>` between big shifts.
-- At least one list, table or numbered routine the reader can use.
-- A `<h2>TL;DR</h2>` with 4–6 bullets. The build moves it to the top of the
-  post (right under the cover), so write it as a summary someone could read
-  instead of the post.
+- Length by register (above). Never pad to a number.
+- Headings: plain and specific (sentence case), only where they help; no
+  fixed count. `<h3>` only if needed.
+- Guides: at least one list, table or numbered routine the reader can use.
+  Essays: only if the argument needs one.
+- TL;DR: optional, guides only, and only when the page is long enough that a
+  summary genuinely helps (over ~1,200 words). Never on essays. When used,
+  `<h2>TL;DR</h2>` with 3–5 bullets; the build moves it to the top.
+- Don't give every page the same shape. Check the last 3 published pages
+  and make this one's structure different where the content allows.
 - Close with a short section that ties the advice to Rep Rot, naturally and
-  honestly (what the app actually does: app limits that lock until you do a
+  honestly; in essays, a paragraph at most and only if it follows from the
+  argument (what the app actually does: app limits that lock until you do a
   set, an alarm that stops only after reps, camera rep counting on the phone,
   push-ups / sit-ups / squats / pull-ups / plank, free plan + 7-day Pro
   trial). One mention mid-post is fine if it genuinely fits. The page adds a

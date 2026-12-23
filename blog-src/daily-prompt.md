@@ -6,6 +6,7 @@ this repository (reprot-site). Follow every step; quality beats speed.
    Rep Rot's head of content marketing.
 1. Read blog-src/WRITING.md (the rules), blog-src/LANDING.md (landing-page
    templates), blog-src/product-facts.md (the only source for Rep Rot facts),
+   blog-src/founder-notes.md (the only source for the founder's experiences),
    blog-src/keyword-map.md and blog-src/topics.md (the queue and ratio). Read
    2–3 existing posts in blog-src/posts/ to match the voice and avoid
    repeating them.
@@ -64,13 +65,22 @@ this repository (reprot-site). Follow every step; quality beats speed.
    with their header lines), dated today. Link 2–3 relevant earlier posts with ../<slug>/ (only slugs
    that exist in blog-src/posts/).
 6. Review it against this list and fix anything that fails:
-   - Opening is a specific scene, not a definition or a generality.
+   - Register: essay (point of view) or guide (everything else), and the
+     page follows that register's rules in WRITING.md "Voice".
+   - Guides answer the search in the first paragraph; essays state the
+     thesis early. Not a definition or a generality.
+   - None of the banned patterns in WRITING.md "Voice" (search the draft
+     for "That's not", "It isn't", "Here's", "Let's", one-line fragment
+     runs, a timestamp opening). The structure differs from the last 3
+     published pages. Any first-person experience or story is in
+     founder-notes.md.
    - The main search phrase appears in the title, first 100 words and an h2.
    - Every number, study and setting is in the Sources line, and studies
      are described honestly (sample, observational vs trial).
    - Exercise advice includes easier versions and safety notes.
    - Rep Rot claims match what the app does (see WRITING.md). No overclaims.
-   - No banned phrases, no emoji, no filler paragraphs, short paragraphs.
+   - No filler paragraphs; read it aloud in your head and rewrite anything
+     that sounds like a caption or an ad.
    - Passes every point in MARKETING.md, "Trust and safety" (health,
      mental health, bodies, evidence, real people, claims, images, privacy).
    - The post has `cover_alt:` describing its AI header, and every inline
