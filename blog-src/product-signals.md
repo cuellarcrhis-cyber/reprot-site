@@ -236,3 +236,20 @@ once the owner decides.
   posts and the App Store text can say so plainly.
 - **Tests:** claim gap (trust: "the alarm will ring"); logged for the owner
   to confirm.
+
+### 2026-12-25 · Does a time limit on Instagram also stop instagram.com? · claim gap
+- **From:** block-instagram-until-you-work-out (brief: briefs/block-instagram-until-you-work-out.md)
+- **Finding:** The bypass every ranking page circles is the same: Instagram
+  in a browser. product-facts.md says Rep Rot locks "apps or categories" and
+  says nothing about websites, so the page can't tell readers whether
+  instagram.com in Safari stays open during a block; it tells them to test it.
+- **Evidence:** Apple iPhone User Guide (iOS 27), Time Allowances: "If an app
+  has an associated website it declares, the Time Allowance applies to both."
+  SERP review 2026-12-25 (vendor pages discuss bypasses; none answers the
+  web question for their own app with a source).
+- **For Rep Rot:** add a line to product-facts.md saying whether a Rep Rot
+  time limit covers an app's website (or lets you add web domains). If it
+  doesn't, covering the declared website of a picked app is the gap to look
+  at; if it does, pages can say so plainly.
+- **Tests:** claim gap (trust: "the block holds"); logged for the owner to
+  confirm.

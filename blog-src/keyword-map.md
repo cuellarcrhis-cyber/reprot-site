@@ -15,5 +15,5 @@ The build fails if two live pages share a primary_query.
 
 ## App seekers (BoF)
 - alarm that makes you do push ups → /blog/alarm-that-makes-you-do-push-ups/ → live → supports: your-alarm-isnt-too-quiet, how-to-do-your-first-push-up, wall-push-ups, stop-checking-phone-in-morning
-- block instagram until you work out → (queued) → supports: how-to-set-app-limits-on-iphone
+- block instagram until you work out → /blog/block-instagram-until-you-work-out/ → live → supports: how-to-set-app-limits-on-iphone, how-to-stop-doomscrolling-on-iphone, bodyweight-squat-form
 - app that locks apps until you run → (queued) → supports: how-to-stay-consistent-with-working-out

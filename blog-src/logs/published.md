@@ -57,3 +57,4 @@
 2026-12-20  side-plank  How to Do a Side Plank (Start on Your Knees)  (1954 words)
 2026-12-21  sleeping-in-on-weekends  Why Sleeping In on Weekends Makes Monday Worse  (2325 words)
 2026-12-23  alarm-that-makes-you-do-push-ups  use case  BoF  The Alarm That Makes You Do Push-Ups to Turn It Off  (1652 words)
+2026-12-25  block-instagram-until-you-work-out  use case  BoF  Block Instagram Until You Work Out (iPhone Setup)  (893 words)
