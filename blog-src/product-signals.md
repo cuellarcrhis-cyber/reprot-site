@@ -253,3 +253,23 @@ once the owner decides.
   at; if it does, pages can say so plainly.
 - **Tests:** claim gap (trust: "the block holds"); logged for the owner to
   confirm.
+
+### 2026-12-28 · What counts as a run for Lock In? · claim gap
+- **From:** lock-apps-until-you-run (brief: briefs/lock-apps-until-you-run.md)
+- **Finding:** The searches for "app that locks apps until you run" return
+  only App Store listings, and most of them count steps or Health activity
+  rather than a run; the two GPS-distance listings that ranked first
+  returned 404 today. product-facts.md says Lock In tracks a set distance
+  "with GPS and motion" but not whether a treadmill or indoor run counts,
+  whether walking the distance counts, whether a run recorded on an Apple
+  Watch counts, or which Location Services access it needs. The page tells
+  readers to plan outdoor runs and claims nothing on these.
+- **Evidence:** SERP review 2026-12-28 (App Store listings opened with
+  WebFetch); Apple Location Services support page (per-app access and
+  Precise Location). No primary study; this is a product-truth gap.
+- **For Rep Rot:** add lines to product-facts.md on treadmill/indoor runs,
+  walking pace, Apple Watch and the location permission Lock In asks for.
+  If a rainy day or a treadmill can't count, a short in-app note at setup
+  saying so would stop the first missed-day surprise.
+- **Tests:** claim gap (trust: "my run will count"); logged for the owner
+  to confirm.
