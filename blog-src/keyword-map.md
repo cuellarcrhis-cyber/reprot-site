@@ -12,6 +12,7 @@ The build fails if two live pages share a primary_query.
 - how to check screen time on iphone → /blog/how-to-check-screen-time-on-iphone/ → live
 - how to get out of bed in the morning → /blog/your-alarm-isnt-too-quiet/ → live
 - how many push-ups a day → /blog/how-many-push-ups-a-day/ → live
+- bedtime procrastination / revenge bedtime procrastination → /blog/revenge-bedtime-procrastination/ → live
 
 ## App seekers (BoF)
 - alarm that makes you do push ups → /blog/alarm-that-makes-you-do-push-ups/ → live → supports: your-alarm-isnt-too-quiet, how-to-do-your-first-push-up, wall-push-ups, stop-checking-phone-in-morning

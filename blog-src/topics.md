@@ -24,13 +24,12 @@ autocomplete, related searches, competitor's own page, owner request)
 - Comparisons/alternatives/roundups are drafts: at most 2 waiting at once.
 
 ## This week
-- [x] An Alarm That Won't Stop Until You Do Push-Ups — alarm that makes you do push ups / exercise alarm app — use case — App seekers — competitor app pages and App Store search show demand; nobody pairs an alarm with an app blocker (links your-alarm-isnt-too-quiet) (2026-12-23, alarm-that-makes-you-do-push-ups; published as "The Alarm That Makes You Do Push-Ups to Turn It Off")
-- [x] Block Instagram Until You Work Out — block instagram until you work out — use case — App seekers — owner example; ranks with small peer sites only (links how-to-set-app-limits-on-iphone) (2026-12-25, block-instagram-until-you-work-out; published as "Block Instagram Until You Work Out (iPhone Setup)")
 - [ ] Lock Your Apps Until You Go for a Run — app that locks apps until you run / run to unlock apps — use case — App seekers — results are almost only App Store listings; no GPS-checked rival (Lock In, Pro)
+- [ ] Lock Your Apps Until You Go to the Gym — app that locks apps until gym — use case — App seekers — only gym check-in app homepages rank (Lock In gym timer, Pro)
+- [ ] How to Block Apps on iPhone (With and Without an App) — how to block apps on iphone — how-to — Screen Time — check overlap with how-to-set-app-limits-on-iphone
 
 ## Queue: BoF (App seekers)
 ### Use cases (publish directly when they name no other app)
-- [ ] Lock Your Apps Until You Go to the Gym — app that locks apps until gym — use case — App seekers — only gym check-in app homepages rank (Lock In gym timer, Pro)
 - [ ] Earn Screen Time by Exercising (for Adults) — earn screen time with exercise — use case — App seekers — category hub phrase; adults only, not parental control
 - [ ] Do Pull-Ups (or Hold a Plank) to Unlock Your Apps — pull up to unlock apps / plank to unlock phone — use case — App seekers — almost no competition; links the pull-up and plank posts
 - [ ] Block TikTok Until You Exercise — block tiktok until you exercise — use case — App seekers — only if 40% is TikTok-specific (its settings, the web loophole); else a section of the Instagram page
@@ -47,7 +46,6 @@ autocomplete, related searches, competitor's own page, owner request)
 - [ ] Apps That Make You Exercise to Unlock Your Phone — app that makes you exercise to unlock apps / push up app blocker — roundup — App seekers — the core category page; every direct rival plus Rep Rot (ours)
 
 ## Queue: MoF (Screen Time / Habits & Focus: settings and habits that end in "an app can enforce this")
-- [ ] How to Block Apps on iPhone (With and Without an App) — how to block apps on iphone — how-to — Screen Time — check overlap with how-to-set-app-limits-on-iphone
 - [ ] How to Lock Apps on iPhone — lock apps iphone — how-to — Screen Time — Face ID lock vs time limits vs Rep Rot
 - [ ] How to Use a Focus Mode on iPhone to Work Without Distractions — focus mode iPhone work — how-to (check overlap with iphone-downtime-and-sleep-focus; work focus only)
 - [ ] How to Hide Apps on iPhone (and Whether It Helps You Scroll Less) — hide apps iPhone — how-to (check Apple's current steps; privacy note)
@@ -68,6 +66,8 @@ autocomplete, related searches, competitor's own page, owner request)
 - [ ] How to Do Jumping Jacks Quietly (Low-Impact Versions for Apartments) — low impact jumping jacks — how-to (no-jump version; knee and pelvic-floor notes as "check with a doctor")
 
 ## Done (blog)
+- [x] An Alarm That Won't Stop Until You Do Push-Ups — alarm that makes you do push ups / exercise alarm app — use case — App seekers — competitor app pages and App Store search show demand; nobody pairs an alarm with an app blocker (links your-alarm-isnt-too-quiet) (2026-12-23, alarm-that-makes-you-do-push-ups; published as "The Alarm That Makes You Do Push-Ups to Turn It Off")
+- [x] Block Instagram Until You Work Out — block instagram until you work out — use case — App seekers — owner example; ranks with small peer sites only (links how-to-set-app-limits-on-iphone) (2026-12-25, block-instagram-until-you-work-out; published as "Block Instagram Until You Work Out (iPhone Setup)")
 - [x] How Long Does It Take to Refocus After a Notification? — how long to refocus after interruption / flow state — point of view (owner request 2026-10-30, from an @blankspacesapp reel. Fact-check: the reel's '15 minutes to flow' and 'beta to alpha brainwaves' claims are popular but weakly supported; use solid research such as Gloria Mark's interruption studies and say what isn't known. Don't name the other app. Done 2026-10-31, how-long-to-refocus-after-a-notification)
 - [x] The Phone Is the Enemy of Focus: Brian Chesky's Big-Screen Rule — how to focus better / phone and focus — point of view (2026-10-29, phone-is-the-enemy-of-focus; from a Silicon Valley Girl Podcast clip)
 - [x] How to Stay Consistent With Working Out: Adjust, Don't Miss — how to stay consistent with working out — point of view (2026-10-29, how-to-stay-consistent-with-working-out; inspired by @sober.fitness and @dailyrepsguy)
