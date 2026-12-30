@@ -273,3 +273,23 @@ once the owner decides.
   saying so would stop the first missed-day surprise.
 - **Tests:** claim gap (trust: "my run will count"); logged for the owner
   to confirm.
+
+### 2026-12-30 · What does the Lock In gym timer do if you leave? · claim gap
+- **From:** lock-apps-until-gym (brief: briefs/lock-apps-until-gym.md)
+- **Finding:** The searches for "app that locks apps until gym" return only
+  App Store listings; the gym ones check arrival (a geofence, a GPS check-in
+  or a photo of equipment) and none says what happens if you leave early.
+  product-facts.md says Lock In's gym timer "starts when you arrive at your
+  gym, or anywhere" but not how arrival is detected, whether stepping out
+  pauses or cancels the timer, or which location access it needs. The page
+  tells readers to stay until the timer is done and claims nothing else.
+- **Evidence:** SERP review 2026-12-30 (three gym-lock listings opened with
+  WebFetch). Product-truth gap, no primary study. Sharpens the 2026-12-28
+  "What counts as a run for Lock In?" entry (same location-permission
+  question).
+- **For Rep Rot:** add lines to product-facts.md on gym arrival detection,
+  leaving mid-session and the location permission. If leaving pauses the
+  timer, saying so on the Lock In setup screen would answer the first
+  question a new user asks.
+- **Tests:** claim gap (trust: "my session will count"); logged for the
+  owner to confirm.
