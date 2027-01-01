@@ -26,7 +26,7 @@ autocomplete, related searches, competitor's own page, owner request)
 ## This week
 - [x] Lock Your Apps Until You Go for a Run — app that locks apps until you run / run to unlock apps — use case — App seekers — results are almost only App Store listings; no GPS-checked rival (Lock In, Pro) (2026-12-28, lock-apps-until-you-run; published as "The App That Locks Apps Until You Run (and a Free Way)"; SERP shows some listings claim GPS, so the page makes no 'only' claim)
 - [x] Lock Your Apps Until You Go to the Gym — app that locks apps until gym — use case — App seekers — only gym check-in app homepages rank (Lock In gym timer, Pro) (2026-12-30, lock-apps-until-gym; published as "Lock Your Apps Until You Go to the Gym: An iPhone Setup"; SERP today was App Store listings only; names no other app)
-- [ ] How to Block Apps on iPhone (With and Without an App) — how to block apps on iphone — how-to — Screen Time — check overlap with how-to-set-app-limits-on-iphone
+- [x] How to Block Apps on iPhone (With and Without an App) — how to block apps on iphone — how-to — Screen Time — check overlap with how-to-set-app-limits-on-iphone (2027-01-01, how-to-block-apps-on-iphone; overlap checked: this page owns 'block' and picks the tool by goal, links the app-limits page for passcode detail)
 
 ## Queue: BoF (App seekers)
 ### Use cases (publish directly when they name no other app)

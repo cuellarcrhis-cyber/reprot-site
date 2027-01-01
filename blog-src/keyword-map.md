@@ -8,6 +8,7 @@ The build fails if two live pages share a primary_query.
 
 ## Live (existing posts that own a phrase)
 - iphone app limits → /blog/how-to-set-app-limits-on-iphone/ → live
+- how to block apps on iphone → /blog/how-to-block-apps-on-iphone/ → live (MoF) → links: block-instagram-until-you-work-out (BoF), how-to-set-app-limits-on-iphone, turn-off-notifications-iphone
 - how to stop doomscrolling → /blog/how-to-stop-doomscrolling-on-iphone/ → live
 - how to check screen time on iphone → /blog/how-to-check-screen-time-on-iphone/ → live
 - how to get out of bed in the morning → /blog/your-alarm-isnt-too-quiet/ → live

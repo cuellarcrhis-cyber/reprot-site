@@ -60,3 +60,4 @@
 2026-12-25  block-instagram-until-you-work-out  use case  BoF  Block Instagram Until You Work Out (iPhone Setup)  (893 words)
 2026-12-28  lock-apps-until-you-run  use case  BoF  The App That Locks Apps Until You Run (and a Free Way)  (900 words)
 2026-12-30  lock-apps-until-gym  use case  BoF  Lock Your Apps Until You Go to the Gym: An iPhone Setup  (896 words)
+2027-01-01  how-to-block-apps-on-iphone  how-to  MoF  How to Block Apps on iPhone (With and Without an App)  (1087 words)
